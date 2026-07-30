@@ -1,0 +1,2030 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nirmal Singh — HubSpot Specialist | Live CRM Build Showcase</title>
+<meta name="description" content="Working CRM builds by Nirmal Singh, HubSpot Implementation Specialist — Top Rated Plus on Upwork. Composites modeled on real engagements across healthcare, SaaS, financial services and QA, plus a real NGO operations system.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0E1220;
+  --bg-panel:#161C30;
+  --bg-elevated:#1E2740;
+  --bg-elevated-2:#252F4C;
+  --border:#2B3552;
+  --border-soft:#212A46;
+  --text:#E9ECF6;
+  --text-dim:#98A1C4;
+  --text-faint:#6B739A;
+  --accent:#E5A335;
+  --accent-soft:#E5A33522;
+  --accent-2:#4FD6C4;
+  --accent-2-soft:#4FD6C422;
+  --danger:#F17368;
+  --radius:10px;
+  --shadow:0 8px 30px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:'Inter',system-ui,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  min-height:100vh;
+}
+h1,h2,h3,.display{font-family:'Fraunces',serif;font-weight:600;letter-spacing:-0.01em;}
+.mono{font-family:'IBM Plex Mono',monospace;}
+a{color:inherit;}
+button{font-family:inherit;}
+
+/* ===== Top ticker ===== */
+.ticker{
+  background:#0A0D18;
+  border-bottom:1px solid var(--border-soft);
+  padding:7px 20px;
+  display:flex;
+  align-items:center;
+  gap:22px;
+  font-family:'IBM Plex Mono',monospace;
+  font-size:11.5px;
+  color:var(--text-faint);
+  overflow-x:auto;
+  white-space:nowrap;
+}
+.ticker .dot{width:6px;height:6px;border-radius:50%;background:var(--accent-2);display:inline-block;margin-right:7px;box-shadow:0 0 8px var(--accent-2);animation:pulse 2s infinite;}
+@keyframes pulse{0%,100%{opacity:1;}50%{opacity:.35;}}
+.ticker b{color:var(--text-dim);font-weight:600;}
+.ticker span.item{display:flex;align-items:center;}
+
+/* ===== Header ===== */
+header.site{
+  padding:20px 28px 0;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:14px;
+  border-bottom:1px solid var(--border-soft);
+  padding-bottom:16px;
+}
+.brand{display:flex;align-items:baseline;gap:10px;}
+.brand .mark{
+  font-family:'Fraunces',serif;font-weight:700;font-size:20px;
+  color:var(--bg);
+  background:var(--accent);
+  padding:3px 8px 4px;
+  border-radius:6px;
+  line-height:1;
+}
+.brand .name{font-size:15px;font-weight:600;letter-spacing:.01em;}
+.brand .sub{font-size:11.5px;color:var(--text-faint);font-family:'IBM Plex Mono',monospace;}
+nav.top-links{display:flex;gap:18px;font-size:13px;color:var(--text-dim);}
+nav.top-links a{text-decoration:none;border-bottom:1px solid transparent;padding-bottom:2px;transition:.15s;}
+nav.top-links a:hover{color:var(--text);border-color:var(--accent);}
+
+/* ===== Hero ===== */
+.hero{
+  padding:56px 28px 30px;
+  max-width:920px;
+}
+.hero .eyebrow{
+  font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--accent);
+  text-transform:uppercase;letter-spacing:.12em;margin-bottom:14px;display:block;
+}
+.hero h1{font-size:clamp(30px,4.4vw,50px);line-height:1.08;margin:0 0 18px;max-width:820px;}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p{font-size:16px;line-height:1.65;color:var(--text-dim);max-width:640px;margin:0 0 6px;}
+.hero .fine{font-size:12.5px;color:var(--text-faint);margin-top:14px;}
+
+/* ===== Services ===== */
+.services{padding:8px 28px 44px;max-width:1180px;margin:0 auto;}
+.services-head{margin-bottom:22px;max-width:640px;}
+.services-head h2{font-size:24px;margin:6px 0 0;}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-bottom:30px;}
+.services-grid:last-of-type{margin-bottom:0;}
+.services-subhead{font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--accent-2);text-transform:uppercase;letter-spacing:.08em;margin:0 0 12px;padding-bottom:8px;border-bottom:1px solid var(--border-soft);}
+.service-card{background:var(--bg-panel);border:1px solid var(--border-soft);border-radius:var(--radius);padding:18px 18px 16px;}
+.service-card .s-icon{color:var(--accent);font-size:13px;margin-bottom:10px;}
+.service-card .s-name{font-weight:600;font-size:14px;margin-bottom:7px;line-height:1.3;}
+.service-card .s-desc{font-size:12.5px;color:var(--text-dim);line-height:1.55;}
+.service-card .s-features{font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:var(--accent);margin-top:10px;padding-top:10px;border-top:1px dashed var(--border);}
+
+/* ===== Tool tab badge ===== */
+.v-tab.tool{border-style:dashed;}
+.v-tab.tool .n{color:var(--accent-2);}
+.v-tab.tool.active{background:var(--accent-2-soft);border-color:var(--accent-2);color:var(--accent-2);}
+.v-tab.tool.active .n{color:var(--accent-2);}
+
+/* ===== Migration view ===== */
+.scenario-switch{display:flex;gap:10px;margin-bottom:20px;}
+.scenario-btn{border:1px solid var(--border);background:var(--bg-panel);color:var(--text-dim);border-radius:8px;padding:10px 16px;font-size:13px;cursor:pointer;}
+.scenario-btn.active{border-color:var(--accent-2);color:var(--accent-2);background:var(--accent-2-soft);font-weight:600;}
+.migration-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-bottom:22px;}
+.migration-stats .m-stat{background:var(--bg-panel);border:1px solid var(--border-soft);border-radius:var(--radius);padding:14px 16px;}
+.migration-stats .m-stat .label{font-size:11px;color:var(--text-faint);text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px;}
+.migration-stats .m-stat .value{font-family:'Fraunces',serif;font-size:22px;}
+.migration-cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+@media (max-width:820px){.migration-cols{grid-template-columns:1fr;}}
+.mtable-wrap{background:var(--bg-panel);border:1px solid var(--border-soft);border-radius:var(--radius);overflow:hidden;}
+.mtable-head{padding:14px 16px;border-bottom:1px solid var(--border-soft);font-size:13px;font-weight:600;display:flex;justify-content:space-between;align-items:center;}
+.mtable-head .count{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--text-faint);font-weight:400;}
+.mtable-body{max-height:560px;overflow-y:auto;}
+.mrow{padding:11px 16px;border-bottom:1px solid var(--border-soft);font-size:12.5px;}
+.mrow:last-child{border-bottom:none;}
+.mrow .mname{font-weight:600;margin-bottom:4px;}
+.mrow .mmeta{color:var(--text-faint);font-size:11.5px;line-height:1.6;}
+.mrow .issues{margin-top:6px;display:flex;gap:5px;flex-wrap:wrap;}
+.issue-tag{font-size:10px;background:var(--danger)22;color:var(--danger);border-radius:999px;padding:2px 8px;}
+.clean-row{cursor:pointer;transition:.12s;}
+.clean-row:hover{background:var(--bg-elevated);}
+.clean-row .fixed-tag{font-size:10px;background:var(--accent-2-soft);color:var(--accent-2);border-radius:999px;padding:2px 8px;}
+.clean-row .merged-detail{display:none;margin-top:8px;padding-top:8px;border-top:1px dashed var(--border);font-size:11.5px;color:var(--text-faint);}
+.clean-row.open .merged-detail{display:block;}
+.clean-row .toggle-hint{font-size:10.5px;color:var(--text-faint);margin-top:4px;}
+.playground{margin-top:26px;}
+.playground-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;}
+.pg-field label{display:block;font-size:12px;color:var(--text-faint);margin-bottom:7px;}
+.pg-field input{width:100%;background:var(--bg-elevated);border:1px solid var(--border);color:var(--text);padding:10px 12px;border-radius:8px;font-size:13px;font-family:'IBM Plex Mono',monospace;}
+.pg-field .pg-out{margin-top:8px;font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--accent-2);min-height:18px;}
+
+/* ===== Full Portal Preview ===== */
+.preview-badge{display:inline-block;background:var(--accent-2-soft);color:var(--accent-2);border-radius:999px;padding:5px 14px;font-size:11.5px;font-weight:600;margin-bottom:6px;}
+.preview-switch{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;}
+.preview-switch .scenario-btn{padding:8px 14px;font-size:12.5px;}
+.record-card{background:var(--bg-panel);border:1px solid var(--border-soft);border-radius:var(--radius);padding:22px 24px;}
+.record-head{display:flex;align-items:center;gap:14px;margin-bottom:18px;padding-bottom:16px;border-bottom:1px solid var(--border-soft);}
+.record-avatar{width:48px;height:48px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-weight:600;font-size:16px;flex:0 0 auto;}
+.record-head .r-name{font-weight:600;font-size:16px;}
+.record-head .r-role{font-size:12.5px;color:var(--text-faint);}
+.record-cols{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+@media (max-width:760px){.record-cols{grid-template-columns:1fr;}}
+.timeline{list-style:none;margin:0;padding:0;}
+.timeline li{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--border-soft);font-size:12.5px;}
+.timeline li:last-child{border-bottom:none;}
+.timeline .t-date{color:var(--text-faint);font-family:'IBM Plex Mono',monospace;flex:0 0 52px;}
+.task-item{display:flex;align-items:center;gap:12px;padding:11px 14px;background:var(--bg-elevated);border:1px solid var(--border);border-radius:8px;margin-bottom:8px;cursor:pointer;}
+.task-item .t-check{width:16px;height:16px;border-radius:4px;border:1.5px solid var(--border-strong,var(--border));flex:0 0 auto;display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--accent-2);}
+.task-item.done{opacity:.5;}
+.task-item.done .t-label{text-decoration:line-through;}
+.task-item.done .t-check{background:var(--accent-2-soft);border-color:var(--accent-2);}
+.task-item .t-label{flex:1;font-size:13px;}
+.task-item .t-due{font-size:11px;color:var(--text-faint);font-family:'IBM Plex Mono',monospace;}
+.meeting-item{display:flex;justify-content:space-between;padding:11px 14px;background:var(--bg-elevated);border:1px solid var(--border);border-radius:8px;margin-bottom:8px;font-size:13px;}
+.meeting-item .m-time{color:var(--text-faint);font-family:'IBM Plex Mono',monospace;font-size:11.5px;}
+.ticket-row{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid var(--border-soft);font-size:13px;}
+.ticket-row:last-child{border-bottom:none;}
+.ticket-id{color:var(--text-faint);font-family:'IBM Plex Mono',monospace;font-size:11.5px;margin-right:8px;}
+.ticket-status{font-size:10.5px;padding:3px 10px;border-radius:999px;font-weight:600;}
+.ticket-status.open{background:var(--danger)22;color:var(--danger);}
+.ticket-status.pending{background:var(--accent-soft);color:var(--accent);}
+.ticket-status.closed{background:var(--accent-2-soft);color:var(--accent-2);}
+.thread-msg{background:var(--bg-elevated);border:1px solid var(--border);border-radius:8px;padding:12px 14px;margin-bottom:8px;font-size:12.5px;}
+.thread-msg .m-from{font-weight:600;font-size:11.5px;color:var(--accent-2);margin-bottom:4px;}
+.report-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;}
+.report-card{background:var(--bg-elevated);border:1px solid var(--border);border-radius:8px;padding:16px 18px;}
+.report-card .rc-title{font-size:12px;color:var(--text-faint);margin-bottom:10px;}
+.tour-callout{background:var(--bg-elevated-2);border:1px solid var(--accent);border-radius:10px;padding:16px 18px;max-width:320px;}
+.tour-callout .tc-step{font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:var(--accent);margin-bottom:8px;}
+.tour-callout .tc-text{font-size:13px;line-height:1.55;margin-bottom:14px;}
+.tour-callout .tc-actions{display:flex;justify-content:space-between;align-items:center;}
+.tour-dots{display:flex;gap:5px;}
+.tour-dots span{width:6px;height:6px;border-radius:50%;background:var(--border);}
+.tour-dots span.active{background:var(--accent);}
+.tour-target{border:2px dashed var(--accent);border-radius:8px;padding:20px;display:flex;align-items:center;justify-content:center;color:var(--text-faint);font-size:12.5px;margin-bottom:16px;background:var(--accent-soft);}
+
+/* ===== NGO project view ===== */
+.ngo-badge{display:inline-block;background:var(--accent-2-soft);color:var(--accent-2);border-radius:999px;padding:5px 14px;font-size:11.5px;font-weight:600;margin-bottom:14px;}
+.module-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;}
+.module-card{background:var(--bg-elevated);border:1px solid var(--border);border-radius:8px;padding:14px 16px;}
+.module-card .m-name{font-weight:600;font-size:13px;margin-bottom:5px;}
+.module-card .m-desc{font-size:12px;color:var(--text-dim);line-height:1.5;}
+.deliv-list{list-style:none;margin:0;padding:0;}
+.deliv-list li{padding:9px 0;border-bottom:1px solid var(--border-soft);font-size:13px;color:var(--text-dim);display:flex;gap:10px;}
+.deliv-list li:last-child{border-bottom:none;}
+.deliv-list li:before{content:"✓";color:var(--accent-2);flex:0 0 auto;}
+
+/* ===== Integrations view ===== */
+.stack-strip{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px;}
+.stack-pill{border:1px solid var(--border);border-radius:999px;padding:6px 13px;font-size:12px;color:var(--text-dim);background:var(--bg-panel);}
+.integration-card{background:var(--bg-panel);border:1px solid var(--border-soft);border-radius:var(--radius);padding:18px 20px;margin-bottom:14px;}
+.integration-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;flex-wrap:wrap;gap:8px;}
+.integration-flow{font-weight:600;font-size:14px;display:flex;align-items:center;gap:8px;}
+.integration-flow .node{background:var(--bg-elevated);border:1px solid var(--border);border-radius:7px;padding:5px 11px;font-size:12.5px;font-weight:500;}
+.integration-flow .arrow{color:var(--accent-2);}
+.integration-status{display:flex;align-items:center;gap:6px;font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--text-faint);}
+.integration-status .dot{width:6px;height:6px;border-radius:50%;}
+.integration-status.live .dot{background:var(--accent-2);box-shadow:0 0 6px var(--accent-2);}
+.integration-status.paused .dot{background:var(--text-faint);}
+.integration-desc{font-size:13px;color:var(--text-dim);line-height:1.55;margin-bottom:10px;}
+.integration-meta{display:flex;gap:22px;font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--text-faint);flex-wrap:wrap;}
+
+/* ===== Vertical switcher ===== */
+.verticals{
+  padding:0 28px 8px;
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  max-width:1180px;
+}
+.v-tab{
+  border:1px solid var(--border);
+  background:var(--bg-panel);
+  color:var(--text-dim);
+  border-radius:999px;
+  padding:9px 16px;
+  font-size:13px;
+  cursor:pointer;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  transition:.15s;
+}
+.v-tab .n{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--text-faint);}
+.v-tab:hover{border-color:var(--accent);color:var(--text);}
+.v-tab.active{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:600;}
+.v-tab.active .n{color:var(--accent);}
+
+.v-caption{
+  padding:2px 28px 22px;
+  max-width:1180px;
+  font-size:13px;
+  color:var(--text-faint);
+  font-style:italic;
+}
+
+/* ===== Section tabs ===== */
+.section-bar{
+  position:sticky;top:0;z-index:20;
+  background:rgba(14,18,32,.92);
+  backdrop-filter:blur(8px);
+  border-top:1px solid var(--border-soft);
+  border-bottom:1px solid var(--border-soft);
+  padding:0 28px;
+  display:flex;
+  gap:4px;
+  overflow-x:auto;
+}
+.s-tab{
+  border:none;background:none;color:var(--text-faint);
+  padding:14px 16px 12px;
+  font-size:13.5px;font-weight:500;
+  cursor:pointer;
+  border-bottom:2px solid transparent;
+  white-space:nowrap;
+  display:flex;align-items:center;gap:7px;
+}
+.s-tab:hover{color:var(--text-dim);}
+.s-tab.active{color:var(--text);border-bottom-color:var(--accent);}
+
+main{padding:30px 28px 90px;max-width:1180px;margin:0 auto;}
+.view{display:none;}
+.view.active{display:block;animation:fade .25s ease;}
+@keyframes fade{from{opacity:0;transform:translateY(4px);}to{opacity:1;transform:translateY(0);}}
+
+/* ===== Cards / grids ===== */
+.kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-bottom:28px;}
+.kpi{background:var(--bg-panel);border:1px solid var(--border-soft);border-radius:var(--radius);padding:18px 18px 16px;}
+.kpi .label{font-size:12px;color:var(--text-faint);text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px;}
+.kpi .value{font-family:'Fraunces',serif;font-size:26px;font-weight:600;}
+.kpi .delta{font-size:12px;margin-top:6px;font-family:'IBM Plex Mono',monospace;}
+.kpi .delta.up{color:var(--accent-2);}
+.kpi .delta.down{color:var(--danger);}
+
+.panel{background:var(--bg-panel);border:1px solid var(--border-soft);border-radius:var(--radius);padding:22px;margin-bottom:20px;}
+.panel h3{margin:0 0 14px;font-size:16px;}
+.panel .hint{font-size:12px;color:var(--text-faint);margin-top:-8px;margin-bottom:16px;}
+
+/* Dashboard stage bars */
+.stagebars{display:flex;flex-direction:column;gap:10px;}
+.stagebar-row{display:grid;grid-template-columns:150px 1fr 90px;align-items:center;gap:12px;font-size:12.5px;}
+.stagebar-row .name{color:var(--text-dim);}
+.stagebar-track{background:var(--bg-elevated);border-radius:6px;height:10px;overflow:hidden;}
+.stagebar-fill{height:100%;background:linear-gradient(90deg,var(--accent-2),var(--accent));border-radius:6px;transition:width .4s ease;}
+.stagebar-row .val{text-align:right;font-family:'IBM Plex Mono',monospace;color:var(--text-dim);}
+
+/* ===== Charts ===== */
+.chart-row{display:grid;grid-template-columns:280px 1fr;gap:20px;margin-bottom:20px;}
+@media (max-width:760px){.chart-row{grid-template-columns:1fr;}}
+.chart-panel{background:var(--bg-panel);border:1px solid var(--border-soft);border-radius:var(--radius);padding:20px 22px;}
+.chart-panel h3{margin:0 0 4px;font-size:15px;}
+.chart-panel .hint{margin-bottom:14px;}
+.donut-body{display:flex;align-items:center;gap:18px;}
+.donut-legend{display:flex;flex-direction:column;gap:6px;font-size:11.5px;}
+.donut-legend .li{display:flex;align-items:center;gap:7px;color:var(--text-dim);}
+.donut-legend .sw{width:9px;height:9px;border-radius:2px;flex:0 0 auto;}
+.donut-legend .pct{font-family:'IBM Plex Mono',monospace;color:var(--text-faint);margin-left:auto;padding-left:8px;}
+.trend-caption{display:flex;justify-content:space-between;font-size:11px;color:var(--text-faint);margin-top:6px;font-family:'IBM Plex Mono',monospace;}
+
+/* ===== Setup Walkthrough ===== */
+.setup-step{background:var(--bg-panel);border:1px solid var(--border-soft);border-radius:var(--radius);padding:20px 22px;margin-bottom:14px;}
+.setup-step-head{display:flex;align-items:center;gap:12px;margin-bottom:14px;}
+.step-num{width:26px;height:26px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:flex;align-items:center;justify-content:center;font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;flex:0 0 auto;}
+.setup-step h3{margin:0;font-size:15px;}
+.property-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;}
+.property-chip{background:var(--bg-elevated);border:1px solid var(--border);border-radius:8px;padding:11px 13px;}
+.property-chip .p-name{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--accent-2);margin-bottom:4px;}
+.property-chip .p-desc{font-size:12px;color:var(--text-dim);line-height:1.5;}
+.capture-list{display:flex;flex-direction:column;gap:10px;}
+.capture-source{display:flex;gap:12px;background:var(--bg-elevated);border:1px solid var(--border);border-radius:8px;padding:12px 14px;}
+.capture-source .c-icon{color:var(--accent-2);font-size:14px;flex:0 0 auto;}
+.capture-source .c-name{font-weight:600;font-size:13px;margin-bottom:3px;}
+.capture-source .c-desc{font-size:12px;color:var(--text-dim);line-height:1.5;}
+.scoring-table{width:100%;border-collapse:collapse;font-size:13px;margin-bottom:18px;}
+.scoring-table td{padding:9px 4px;border-bottom:1px solid var(--border-soft);}
+.scoring-table td:last-child{text-align:right;font-family:'IBM Plex Mono',monospace;}
+.scoring-table td.pos{color:var(--accent-2);}
+.scoring-table td.neg{color:var(--danger);}
+.score-example{background:var(--bg-elevated);border:1px solid var(--border);border-radius:8px;padding:16px 18px;}
+.score-example .se-title{font-size:12.5px;color:var(--text-faint);margin-bottom:10px;font-family:'IBM Plex Mono',monospace;}
+.score-example .se-row{display:flex;justify-content:space-between;font-size:13px;padding:5px 0;color:var(--text-dim);}
+.score-example .se-total{display:flex;justify-content:space-between;font-size:14px;padding-top:10px;margin-top:6px;border-top:1px dashed var(--border);font-weight:600;color:var(--accent-2);}
+.rule-box{background:var(--accent-2-soft);border:1px solid var(--accent-2);border-radius:8px;padding:16px 18px;font-size:13px;color:var(--text);line-height:1.6;}
+.rule-box .r-label{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--accent-2);text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px;}
+.attr-row{display:grid;grid-template-columns:170px 1fr 50px;gap:12px;align-items:center;font-size:12.5px;margin-bottom:10px;}
+.attr-row .a-name{color:var(--text-dim);}
+.attr-track{background:var(--bg-elevated);border-radius:6px;height:10px;overflow:hidden;}
+.attr-fill{height:100%;border-radius:6px;}
+.attr-row .a-pct{text-align:right;font-family:'IBM Plex Mono',monospace;color:var(--text-faint);}
+
+/* ===== Pipeline / kanban ===== */
+.pipeline-wrap{overflow-x:auto;padding-bottom:10px;}
+.board{display:flex;gap:14px;min-width:max-content;}
+.column{width:230px;flex:0 0 230px;background:var(--bg-panel);border:1px solid var(--border-soft);border-radius:var(--radius);padding:12px;display:flex;flex-direction:column;gap:10px;min-height:120px;}
+.column.dragover{border-color:var(--accent);background:var(--accent-soft);}
+.column-head{display:flex;justify-content:space-between;align-items:baseline;font-size:12.5px;color:var(--text-dim);padding:0 2px 4px;border-bottom:1px solid var(--border-soft);margin-bottom:2px;}
+.column-head .amt{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--text-faint);}
+.deal-card{
+  background:var(--bg-elevated);
+  border:1px solid var(--border);
+  border-radius:8px;
+  padding:11px 12px;
+  cursor:grab;
+  font-size:12.5px;
+}
+.deal-card:active{cursor:grabbing;}
+.deal-card.dragging{opacity:.4;}
+.deal-card .dname{font-weight:600;font-size:13px;margin-bottom:3px;}
+.deal-card .dco{color:var(--text-faint);font-size:11.5px;margin-bottom:8px;}
+.deal-card .dval{font-family:'IBM Plex Mono',monospace;color:var(--accent);font-size:12.5px;}
+.deal-card .downer{color:var(--text-faint);font-size:10.5px;margin-top:5px;}
+
+.toast{
+  position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(20px);
+  background:var(--bg-elevated-2);border:1px solid var(--accent);color:var(--text);
+  padding:10px 18px;border-radius:8px;font-size:12.5px;box-shadow:var(--shadow);
+  opacity:0;transition:.25s;pointer-events:none;z-index:100;font-family:'IBM Plex Mono',monospace;
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+
+/* ===== Contacts ===== */
+.contacts-toolbar{display:flex;gap:10px;margin-bottom:16px;flex-wrap:wrap;}
+.contacts-toolbar input{
+  background:var(--bg-panel);border:1px solid var(--border);color:var(--text);
+  padding:9px 13px;border-radius:8px;font-size:13px;width:260px;
+}
+table.contacts{width:100%;border-collapse:collapse;font-size:13px;}
+table.contacts th{text-align:left;color:var(--text-faint);font-weight:500;font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;padding:10px 12px;border-bottom:1px solid var(--border);}
+table.contacts td{padding:11px 12px;border-bottom:1px solid var(--border-soft);}
+table.contacts tr:hover td{background:var(--bg-elevated);}
+.tag{display:inline-block;background:var(--accent-2-soft);color:var(--accent-2);border-radius:999px;padding:3px 10px;font-size:11px;}
+.score{font-family:'IBM Plex Mono',monospace;}
+.score.high{color:var(--accent-2);}
+.score.med{color:var(--accent);}
+.score.low{color:var(--text-faint);}
+
+/* ===== Workflows ===== */
+.workflow{background:var(--bg-panel);border:1px solid var(--border-soft);border-radius:var(--radius);padding:18px 20px;margin-bottom:14px;}
+.workflow-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;}
+.workflow-head .wname{font-weight:600;font-size:14.5px;}
+.switch{position:relative;display:inline-block;width:38px;height:21px;flex:0 0 auto;}
+.switch input{opacity:0;width:0;height:0;}
+.slider{position:absolute;inset:0;background:var(--bg-elevated-2);border:1px solid var(--border);border-radius:999px;cursor:pointer;transition:.2s;}
+.slider:before{content:"";position:absolute;height:15px;width:15px;left:2px;top:2px;background:var(--text-faint);border-radius:50%;transition:.2s;}
+input:checked + .slider{background:var(--accent-soft);border-color:var(--accent);}
+input:checked + .slider:before{transform:translateX(17px);background:var(--accent);}
+.chain{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;}
+.chip{background:var(--bg-elevated);border:1px solid var(--border);border-radius:7px;padding:7px 12px;font-size:12px;color:var(--text-dim);}
+.chip.trigger{border-color:var(--accent-2);color:var(--accent-2);background:var(--accent-2-soft);}
+.arrow{color:var(--text-faint);font-size:13px;}
+.workflow .note{font-size:11.5px;color:var(--text-faint);}
+.workflow.off .chain{opacity:.4;}
+
+/* ===== Quote ===== */
+.quote-doc{background:#F7F4EC;color:#20242E;border-radius:10px;padding:34px 38px;max-width:640px;box-shadow:var(--shadow);}
+.quote-doc .qhead{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:2px solid #20242E;padding-bottom:16px;margin-bottom:20px;}
+.quote-doc .qbrand{font-family:'Fraunces',serif;font-weight:700;font-size:19px;}
+.quote-doc .qmeta{text-align:right;font-size:11.5px;color:#5a5f6e;font-family:'IBM Plex Mono',monospace;line-height:1.6;}
+.quote-doc .qto{font-size:13px;margin-bottom:20px;line-height:1.6;}
+.quote-doc table{width:100%;border-collapse:collapse;font-size:12.5px;margin-bottom:16px;}
+.quote-doc th{text-align:left;padding:8px 4px;border-bottom:1px solid #20242E;font-size:11px;text-transform:uppercase;letter-spacing:.04em;}
+.quote-doc td{padding:9px 4px;border-bottom:1px solid #d8d3c4;}
+.quote-doc .qtotal{display:flex;justify-content:flex-end;gap:30px;font-family:'IBM Plex Mono',monospace;font-size:14px;padding-top:8px;}
+.quote-doc .qnote{font-size:11px;color:#5a5f6e;margin-top:18px;line-height:1.6;}
+.print-btn{
+  margin-top:18px;background:var(--accent);color:#20242E;border:none;padding:10px 18px;
+  border-radius:8px;font-weight:600;font-size:13px;cursor:pointer;
+}
+.print-btn:hover{filter:brightness(1.08);}
+
+/* ===== Forecast ===== */
+.forecast-summary{display:flex;gap:28px;flex-wrap:wrap;margin-bottom:24px;}
+.forecast-summary .f-stat .label{font-size:12px;color:var(--text-faint);margin-bottom:4px;}
+.forecast-summary .f-stat .value{font-family:'Fraunces',serif;font-size:24px;}
+.fbar-row{display:grid;grid-template-columns:170px 1fr 130px;gap:12px;align-items:center;font-size:12.5px;margin-bottom:12px;}
+.fbar-row .name{color:var(--text-dim);}
+.fbar-track{background:var(--bg-elevated);border-radius:6px;height:16px;overflow:hidden;position:relative;}
+.fbar-fill{height:100%;background:var(--accent-2);opacity:.85;}
+.fbar-row .figs{font-family:'IBM Plex Mono',monospace;color:var(--text-faint);text-align:right;}
+
+/* ===== Footer ===== */
+footer.site{border-top:1px solid var(--border-soft);padding:30px 28px 50px;max-width:1180px;margin:0 auto;}
+footer.site p{font-size:12px;color:var(--text-faint);line-height:1.7;max-width:760px;}
+footer.site .contact{margin-top:14px;font-size:13px;color:var(--text-dim);}
+footer.site .contact a{color:var(--accent);text-decoration:none;}
+
+@media print{
+  .ticker,header.site,.hero,.verticals,.v-caption,.section-bar,footer.site,.toast{display:none !important;}
+  main{padding:0;}
+  body{background:#fff;}
+  .view{display:none !important;}
+  .view.printing{display:block !important;}
+}
+
+@media (max-width:640px){
+  .stagebar-row,.fbar-row{grid-template-columns:1fr;gap:4px;}
+  .stagebar-row .val,.fbar-row .figs{text-align:left;}
+  .quote-doc{padding:22px 18px;}
+}
+</style>
+</head>
+<body>
+
+<div class="ticker" id="ticker"></div>
+
+<header class="site">
+  <div class="brand">
+    <span class="mark">NS</span>
+    <div>
+      <div class="name">Nirmal Singh</div>
+      <div class="sub">HubSpot Implementation Specialist · Top Rated Plus, Upwork</div>
+    </div>
+  </div>
+  <nav class="top-links">
+    <a href="#/healthcare/dashboard">Live builds ↓</a>
+    <a href="#/migration">Migration ↓</a>
+    <a href="#/integrations">Integrations ↓</a>
+    <a href="#/preview">Full Portal Preview ↓</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <span class="eyebrow">One CRM engine · built and run by one person</span>
+  <h1>Not screenshots — <em>click into</em> a real HubSpot-style build for four different businesses.</h1>
+  <p>Drag deals across a live pipeline, flip an automation on, print a quote, watch the forecast move. I'm Nirmal — I build HubSpot systems for a living, and each build below is styled after a real engagement I've run. The company names and records are fictional, but the structure, stages and automations reflect exactly how I configure these systems for clients.</p>
+  <p class="fine">◆ Everything is clickable ◆ Every total recalculates ◆ All company names and contacts are fictional, except the NGO project</p>
+</section>
+
+<section class="services">
+  <div class="services-head">
+    <span class="eyebrow">What I actually build</span>
+    <h2>HubSpot, hub by hub — plus what runs around it</h2>
+  </div>
+
+  <div class="services-subhead">HubSpot specialization</div>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="s-icon">◆</div>
+      <div class="s-name">HubSpot Sales Hub</div>
+      <div class="s-desc">Multi-pipeline setup, custom deal stages, quote templates, deal automation, forecasting and rep-level reporting. This is where I spend most of my time — getting pipelines to match how a team actually sells, not a generic template.</div>
+      <div class="s-features">Pipelines · Deal stages · Quotes · Forecasting</div>
+    </div>
+    <div class="service-card">
+      <div class="s-icon">◆</div>
+      <div class="s-name">HubSpot Marketing Hub</div>
+      <div class="s-desc">Email campaigns, lead nurture sequences, landing pages, lead scoring models and list segmentation — built to feed clean, sales-ready leads into the pipeline, not just top-of-funnel noise.</div>
+      <div class="s-features">Campaigns · Nurture flows · Lead scoring · Landing pages</div>
+    </div>
+    <div class="service-card">
+      <div class="s-icon">◆</div>
+      <div class="s-name">HubSpot CRM &amp; Pipeline Architecture</div>
+      <div class="s-desc">Custom objects, properties, association labels and multi-pipeline structures designed around how the business actually operates — the foundation everything else in HubSpot sits on.</div>
+      <div class="s-features">Custom objects · Properties · Associations</div>
+    </div>
+    <div class="service-card">
+      <div class="s-icon">◆</div>
+      <div class="s-name">HubSpot Operations Hub</div>
+      <div class="s-desc">Custom-coded workflows, data sync between HubSpot and other systems, programmable automation, and data quality tooling for teams whose needs outgrow the standard workflow builder.</div>
+      <div class="s-features">Data sync · Custom workflows · Data quality</div>
+    </div>
+    <div class="service-card">
+      <div class="s-icon">◆</div>
+      <div class="s-name">HubSpot Service Hub</div>
+      <div class="s-desc">Ticketing pipelines, help desk setup, SLA rules, and customer feedback surveys (CSAT/NPS) — connected back to the same contact record as sales and marketing.</div>
+      <div class="s-features">Ticketing · SLAs · CSAT / NPS surveys</div>
+    </div>
+    <div class="service-card">
+      <div class="s-icon">◆</div>
+      <div class="s-name">HubSpot Reporting &amp; Attribution</div>
+      <div class="s-desc">Custom reports, multi-touch revenue attribution, and dashboards built for what leadership actually wants to see — not the default report library.</div>
+      <div class="s-features">Custom reports · Attribution · Dashboards</div>
+    </div>
+  </div>
+
+  <div class="services-subhead">What runs around it</div>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="s-icon">◆</div>
+      <div class="s-name">CRM Data Cleanup, Deduplication &amp; Migration</div>
+      <div class="s-desc">Messy spreadsheets and legacy exports turned into clean, merge-ready CRM records — every row traceable back to its source.</div>
+    </div>
+    <div class="service-card">
+      <div class="s-icon">◆</div>
+      <div class="s-name">Workflow Automation — Make.com, n8n, Zapier</div>
+      <div class="s-desc">The connective tissue between your CRM and everything else: forms, sheets, calendars, billing, and internal tools.</div>
+    </div>
+    <div class="service-card">
+      <div class="s-icon">◆</div>
+      <div class="s-name">AI Voice Agents</div>
+      <div class="s-desc">Inbound and outbound calling agents that qualify leads, log call outcomes, and hand off to your CRM automatically.</div>
+    </div>
+    <div class="service-card">
+      <div class="s-icon">◆</div>
+      <div class="s-name">WhatsApp CRM Integration</div>
+      <div class="s-desc">WhatsApp Business API (via Interakt and similar) wired into your CRM for two-way, logged conversations at scale.</div>
+    </div>
+    <div class="service-card">
+      <div class="s-icon">◆</div>
+      <div class="s-name">Healthcare &amp; EHR Data Background</div>
+      <div class="s-desc">Hands-on experience across Epic, Kareo, DrChrono, AdvancedMD, Athenahealth and Practice Fusion from my time in remote patient monitoring data.</div>
+    </div>
+  </div>
+</section>
+
+<div class="verticals" id="verticalTabs"></div>
+<div class="v-caption" id="verticalCaption"></div>
+
+<div class="section-bar" id="sectionTabs"></div>
+
+<main>
+  <div class="view" id="view-dashboard"></div>
+  <div class="view" id="view-setup"></div>
+  <div class="view" id="view-pipeline"></div>
+  <div class="view" id="view-contacts"></div>
+  <div class="view" id="view-workflows"></div>
+  <div class="view" id="view-quote"></div>
+  <div class="view" id="view-forecast"></div>
+  <div class="view" id="view-migration"></div>
+  <div class="view" id="view-integrations"></div>
+  <div class="view" id="view-preview"></div>
+</main>
+
+<footer class="site">
+  <p><strong>About this page.</strong> These builds are portfolio pieces I put together to show how I actually configure HubSpot, GoHighLevel and Zoho CRM systems for clients — a working pipeline, real automation logic, a document that prints properly, a forecast that responds to the data, a migration shown honestly. Every company, contact and figure shown is fictional (except the NGO project, which is real); each build is a composite modeled on the shape of a real engagement (noted at the top of each tab), not a reproduction of any client's actual data. No affiliation with HubSpot, Salesforce or any CRM vendor — these builds simply follow interface conventions people already recognize.</p>
+  <p class="contact">Nirmal Singh — HubSpot Implementation Specialist. Founder of GuidexCRM Solutions.</p>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* ============================= DATA ============================= */
+const VERTICALS = {
+  healthcare: {
+    label: "Healthcare",
+    company: "Oakbridge Oncology Group",
+    inspiredBy: "Modeled on an oncology clinic engagement I ran — duplicate-record cleanup and a rebuilt referral workflow in HubSpot.",
+    currency: "$",
+    trend6mo: [9800, 12400, 15200, 18900, 21000, 24600],
+    stages: ["New Referral","Records Requested","Consult Scheduled","Consult Completed","Treatment Plan Started","Active Patient"],
+    probabilities: [10,25,45,65,85,100],
+    deals: [
+      {id:"h1",name:"Referral — Dr. Patel (Cardiology)",company:"Fairview Medical Group",value:4200,stage:0,owner:"Nirmal S."},
+      {id:"h2",name:"Referral — Dr. Nolan (Primary Care)",company:"Nolan Family Practice",value:3600,stage:0,owner:"Nirmal S."},
+      {id:"h3",name:"Referral — Sunrise Imaging",company:"Sunrise Imaging Center",value:5100,stage:1,owner:"Nirmal S."},
+      {id:"h4",name:"Referral — Dr. Whitfield",company:"Whitfield Internal Medicine",value:4800,stage:1,owner:"Nirmal S."},
+      {id:"h5",name:"Referral — Community Health Partners",company:"Community Health Partners",value:6200,stage:2,owner:"Nirmal S."},
+      {id:"h6",name:"Referral — Dr. Ibarra",company:"Ibarra Family Clinic",value:3900,stage:3,owner:"Nirmal S."},
+      {id:"h7",name:"Referral — Lakeside OB/GYN",company:"Lakeside OB/GYN",value:5600,stage:4,owner:"Nirmal S."},
+      {id:"h8",name:"Referral — Dr. Chen (Oncology PCP)",company:"Chen Family Medicine",value:7400,stage:5,owner:"Nirmal S."},
+    ],
+    contacts: [
+      {name:"Dr. Alan Patel", role:"Referring Cardiologist", company:"Fairview Medical Group", email:"a.patel@fairviewmed.example", tag:"Referral Partner", score:88},
+      {name:"Dr. Renee Nolan", role:"Primary Care Physician", company:"Nolan Family Practice", email:"r.nolan@nolanfp.example", tag:"Referral Partner", score:74},
+      {name:"Sunrise Imaging Center", role:"Diagnostic Partner", company:"Sunrise Imaging", email:"referrals@sunriseimaging.example", tag:"Facility", score:91},
+      {name:"Dr. Grace Whitfield", role:"Internist", company:"Whitfield Internal Medicine", email:"g.whitfield@wim.example", tag:"Referral Partner", score:65},
+      {name:"Dr. Miguel Ibarra", role:"Family Physician", company:"Ibarra Family Clinic", email:"m.ibarra@ifc.example", tag:"Referral Partner", score:58},
+      {name:"Dr. Hana Chen", role:"Oncology PCP", company:"Chen Family Medicine", email:"h.chen@chenfm.example", tag:"Top Referrer", score:96},
+    ],
+    workflows: [
+      {name:"New Referral Auto-Assign", trigger:"Referral form submitted", steps:["Assign to intake rep by zip code","Send records-request fax + email","Create 48-hr follow-up task"], active:true, note:"Next match: any new referral form submission"},
+      {name:"Records Request Reminder", trigger:"3 days in 'Records Requested'", steps:["Send reminder to referring office","Notify intake lead if 7 days pass"], active:true, note:"Next match: Sunrise Imaging, Whitfield Internal Medicine"},
+      {name:"No-Show Recovery", trigger:"Consult marked no-show", steps:["Send reschedule link via SMS","Flag for callback in 24 hrs"], active:false, note:"Currently paused — clinic requested manual handling"},
+    ],
+    setup: {
+      properties: [
+        {name:"Referral Source", desc:"Which physician, facility or channel the referral came from."},
+        {name:"Referring Physician NPI", desc:"National Provider Identifier, captured for compliance and reporting."},
+        {name:"Insurance Verified", desc:"Yes/No flag set once the front desk confirms coverage."},
+        {name:"Records Received Date", desc:"Timestamp for when referral records actually arrive."},
+        {name:"Patient Intake Score", desc:"The custom score property described below."},
+      ],
+      leadCapture: [
+        {source:"Referral fax/email intake form", desc:"Front-desk staff log incoming referrals directly into HubSpot from fax or email."},
+        {source:"Partner facility portal", desc:"A lightweight form embedded on partner sites for direct digital referrals."},
+        {source:"Phone intake", desc:"Referrals called in are logged live by staff during the call."},
+      ],
+      scoring: {
+        criteria: [
+          {label:"Referral from a top-referring physician", points:20},
+          {label:"Insurance verified", points:15},
+          {label:"Records received within 48 hours", points:15},
+          {label:"Consult scheduled", points:25},
+          {label:"Prior no-show on file", points:-20},
+        ],
+        exampleName: "Dr. Hana Chen referral",
+        exampleBreakdown: [
+          {label:"Top-referring physician", points:20},
+          {label:"Insurance verified", points:15},
+          {label:"Records received in 48h", points:15},
+        ],
+      },
+      dealRule: "When Patient Intake Score reaches 40+ and a consult is scheduled, HubSpot auto-creates a deal in \"Consult Scheduled\" — deal value set to the estimated first-year patient value.",
+      attribution: [
+        {source:"Referring physician", pct:55},
+        {source:"Partner facility", pct:25},
+        {source:"Self-referral / web", pct:12},
+        {source:"Community outreach", pct:8},
+      ],
+    },
+    quote: {
+      number:"GX-OQ-2201", client:"Oakbridge Oncology Group", clientAddr:"Attn: Practice Operations · 4400 Meridian Way, Suite 210",
+      items:[
+        {desc:"HubSpot Sales Hub Professional — referral pipeline setup", qty:1, rate:2400},
+        {desc:"Duplicate contact cleanup & merge (est. 3,000 records)", qty:1, rate:1600},
+        {desc:"Referral workflow automation (3 workflows)", qty:1, rate:1200},
+        {desc:"Monthly retainer — reporting & optimization", qty:1, rate:650},
+      ],
+      notes:"50% due on kickoff, balance on go-live. Retainer billed monthly starting month 2."
+    }
+  },
+
+  saas: {
+    label: "B2B SaaS",
+    company: "Verdant Health (Wellness SaaS)",
+    inspiredBy: "Modeled on a health & wellness SaaS engagement I ran — HubSpot built from scratch with lead scoring and nurture sequences.",
+    currency: "$",
+    trend6mo: [4200, 6800, 9100, 11200, 14500, 16800],
+    stages: ["Trial Started","Product Qualified Lead","Demo Booked","Demo Completed","Proposal Sent","Closed Won"],
+    probabilities: [10,30,50,65,85,100],
+    deals: [
+      {id:"s1",name:"Trial — Bloom Fitness Studios",company:"Bloom Fitness Studios",value:8400,stage:0,owner:"Nirmal S."},
+      {id:"s2",name:"Trial — Northwind Wellness",company:"Northwind Wellness",value:6200,stage:0,owner:"Nirmal S."},
+      {id:"s3",name:"Trial — Pulse Corporate Wellness",company:"Pulse Corporate Wellness",value:14500,stage:1,owner:"Nirmal S."},
+      {id:"s4",name:"Trial — Willowbrook Clinics",company:"Willowbrook Clinics",value:9800,stage:1,owner:"Nirmal S."},
+      {id:"s5",name:"Trial — FitPath Studios",company:"FitPath Studios",value:5400,stage:2,owner:"Nirmal S."},
+      {id:"s6",name:"Trial — Anchor Health Group",company:"Anchor Health Group",value:21000,stage:3,owner:"Nirmal S."},
+      {id:"s7",name:"Trial — Evergreen Wellness Co.",company:"Evergreen Wellness Co.",value:11200,stage:4,owner:"Nirmal S."},
+      {id:"s8",name:"Trial — Solstice Health App",company:"Solstice Health App",value:16800,stage:5,owner:"Nirmal S."},
+    ],
+    contacts: [
+      {name:"Erin Malloy", role:"Head of Ops", company:"Bloom Fitness Studios", email:"erin@bloomfitness.example", tag:"Trial User", score:41},
+      {name:"Owen Vance", role:"Founder", company:"Northwind Wellness", email:"owen@northwindwell.example", tag:"Trial User", score:37},
+      {name:"Priya Anand", role:"VP People", company:"Pulse Corporate Wellness", email:"priya@pulsewellness.example", tag:"PQL", score:79},
+      {name:"Tom Reyes", role:"Clinic Director", company:"Willowbrook Clinics", email:"tom@willowbrookclinics.example", tag:"PQL", score:72},
+      {name:"Nadia Ferris", role:"COO", company:"Anchor Health Group", email:"nadia@anchorhealth.example", tag:"Hot Lead", score:94},
+      {name:"Ben Okafor", role:"CTO", company:"Solstice Health App", email:"ben@solsticehealth.example", tag:"Closed Won", score:98},
+    ],
+    workflows: [
+      {name:"Trial Activation Nurture", trigger:"Trial account created", steps:["Send welcome + setup guide","Day-3 check-in email","Day-7 usage nudge if inactive"], active:true, note:"Next match: Bloom Fitness Studios, Northwind Wellness"},
+      {name:"PQL Lead Scoring Alert", trigger:"Lead score crosses 70", steps:["Notify assigned AE via Slack","Create demo-booking task"], active:true, note:"Next match: Pulse Corporate Wellness, Willowbrook Clinics"},
+      {name:"Demo No-Show Recovery", trigger:"Demo marked no-show", steps:["Send reschedule link","Add to re-engagement sequence"], active:true, note:"Next match: any missed demo this week"},
+    ],
+    setup: {
+      properties: [
+        {name:"Trial Signup Source", desc:"Which channel drove the trial signup — website, in-app, or SDR outreach."},
+        {name:"Product Qualified Lead (PQL) Score", desc:"The custom score property described below."},
+        {name:"Trial Plan Tier", desc:"Which plan the trial account is on, since scoring weights differ by tier."},
+        {name:"Seats Requested", desc:"Number of teammates invited during the trial — a strong buying signal."},
+        {name:"Trial End Date", desc:"Drives the nurture and renewal-risk workflows."},
+      ],
+      leadCapture: [
+        {source:"Website trial signup form", desc:"Self-serve signups create a contact + trial company record automatically."},
+        {source:"In-app upgrade prompt", desc:"Product usage triggers an in-app prompt that logs intent straight to HubSpot."},
+        {source:"Outbound SDR list", desc:"Manually sourced leads added by the SDR team for target accounts."},
+      ],
+      scoring: {
+        criteria: [
+          {label:"Logged in 3+ times in first week", points:15},
+          {label:"Invited a teammate", points:20},
+          {label:"Used a core feature", points:25},
+          {label:"Requested a demo", points:30},
+          {label:"Inactive 5+ days", points:-15},
+        ],
+        exampleName: "Anchor Health Group",
+        exampleBreakdown: [
+          {label:"Logged in 3+ times", points:15},
+          {label:"Invited a teammate", points:20},
+          {label:"Used a core feature", points:25},
+        ],
+      },
+      dealRule: "When PQL Score reaches 50+, HubSpot auto-creates a deal in \"Product Qualified Lead\" and assigns it to the next AE in the round-robin queue.",
+      attribution: [
+        {source:"Website trial signup", pct:40},
+        {source:"Product-led upgrade prompt", pct:30},
+        {source:"Outbound SDR", pct:20},
+        {source:"Referral", pct:10},
+      ],
+    },
+    quote: {
+      number:"GX-SQ-3305", client:"Anchor Health Group", clientAddr:"Attn: Nadia Ferris, COO · 900 Riverpark Blvd",
+      items:[
+        {desc:"HubSpot Marketing Hub Professional — annual", qty:1, rate:9600},
+        {desc:"HubSpot Sales Hub Professional — annual (5 seats)", qty:1, rate:6000},
+        {desc:"Lead scoring model + nurture build", qty:1, rate:2800},
+        {desc:"Onboarding & migration", qty:1, rate:1800},
+      ],
+      notes:"Annual contract, billed upfront. Includes 90-day post-launch optimization window."
+    }
+  },
+
+  finance: {
+    label: "Financial Services",
+    company: "Meridian Capital Advisors",
+    inspiredBy: "Modeled on a US financial services engagement I ran — Sales Hub + Marketing Hub + an AI Voice Agent I built for inbound qualification.",
+    currency: "$",
+    trend6mo: [95000, 180000, 240000, 410000, 560000, 890000],
+    stages: ["AI-Qualified Lead","Discovery Call","Portfolio Review","Proposal Sent","Onboarding","Closed Won"],
+    probabilities: [10,30,50,70,90,100],
+    deals: [
+      {id:"f1",name:"Prospect — R. Halloway (referral)",company:"—",value:180000,stage:0,owner:"AI Voice Agent"},
+      {id:"f2",name:"Prospect — inbound web form",company:"—",value:95000,stage:0,owner:"AI Voice Agent"},
+      {id:"f3",name:"Prospect — D. Osei",company:"—",value:340000,stage:1,owner:"Nirmal S."},
+      {id:"f4",name:"Prospect — L. Fitzgerald",company:"—",value:220000,stage:1,owner:"Nirmal S."},
+      {id:"f5",name:"Prospect — M. Andretti",company:"—",value:410000,stage:2,owner:"Nirmal S."},
+      {id:"f6",name:"Prospect — S. Kowalski",company:"—",value:275000,stage:3,owner:"Nirmal S."},
+      {id:"f7",name:"Prospect — T. Alvarado",company:"—",value:560000,stage:4,owner:"Nirmal S."},
+      {id:"f8",name:"Prospect — V. Chandra",company:"—",value:890000,stage:5,owner:"Nirmal S."},
+    ],
+    contacts: [
+      {name:"Rita Halloway", role:"Prospective Client", company:"—", email:"r.halloway@example.com", tag:"AI-Qualified", score:62, aum:"$180,000"},
+      {name:"David Osei", role:"Prospective Client", company:"—", email:"d.osei@example.com", tag:"Discovery Stage", score:70, aum:"$340,000"},
+      {name:"Laura Fitzgerald", role:"Prospective Client", company:"—", email:"l.fitzgerald@example.com", tag:"Discovery Stage", score:68, aum:"$220,000"},
+      {name:"Marco Andretti", role:"Prospective Client", company:"—", email:"m.andretti@example.com", tag:"Portfolio Review", score:81, aum:"$410,000"},
+      {name:"Tomas Alvarado", role:"Prospective Client", company:"—", email:"t.alvarado@example.com", tag:"Proposal Sent", score:89, aum:"$560,000"},
+      {name:"Vinita Chandra", role:"New Client", company:"—", email:"v.chandra@example.com", tag:"Closed Won", score:99, aum:"$890,000"},
+    ],
+    workflows: [
+      {name:"AI Voice Agent Inbound Qualification", trigger:"Inbound call or missed call", steps:["AI agent answers, asks 4 qualifying questions","Logs AUM range + intent to CRM","Books discovery call if qualified"], active:true, note:"Next match: any inbound call to the main line"},
+      {name:"Portfolio Review Reminder", trigger:"5 days before scheduled review", steps:["Send prep checklist to prospect","Notify advisor with account snapshot"], active:true, note:"Next match: Marco Andretti — review in 4 days"},
+      {name:"Onboarding Document Chase", trigger:"Proposal signed", steps:["Send document checklist","Daily reminder until all docs received"], active:true, note:"Next match: Tomas Alvarado — 2 documents outstanding"},
+    ],
+    setup: {
+      properties: [
+        {name:"Lead Source", desc:"Inbound call, website form, or referral — captured at first contact."},
+        {name:"AUM Range (self-reported)", desc:"Assets under management range stated during qualification."},
+        {name:"AI Voice Qualification Score", desc:"The custom score property described below."},
+        {name:"Compliance Consent Captured", desc:"Yes/No flag required before any advisory conversation proceeds."},
+      ],
+      leadCapture: [
+        {source:"AI Voice Agent inbound call", desc:"Every inbound and missed call is answered, qualified, and logged automatically."},
+        {source:"Website contact form", desc:"Standard web inquiries create a contact with source tagged."},
+        {source:"Referral from existing client", desc:"Manually logged by the advisor after a client introduction."},
+      ],
+      scoring: {
+        criteria: [
+          {label:"AUM stated above $250k", points:30},
+          {label:"Compliance consent captured", points:10},
+          {label:"Call duration over 3 minutes", points:15},
+          {label:"Requested a portfolio review", points:25},
+        ],
+        exampleName: "Tomas Alvarado (inbound call)",
+        exampleBreakdown: [
+          {label:"AUM stated $560k", points:30},
+          {label:"Compliance consent captured", points:10},
+          {label:"Call duration 5 min", points:15},
+          {label:"Requested portfolio review", points:25},
+        ],
+      },
+      dealRule: "When AI Voice Qualification Score reaches 50+, HubSpot creates a deal in \"AI-Qualified Lead\" and notifies the advisor via Slack for same-day follow-up.",
+      attribution: [
+        {source:"AI Voice Agent inbound", pct:45},
+        {source:"Referral", pct:30},
+        {source:"Website form", pct:15},
+        {source:"Paid search", pct:10},
+      ],
+    },
+    quote: {
+      number:"GX-FQ-4108", client:"Meridian Capital Advisors", clientAddr:"Attn: Compliance & Ops · 12 Harbor Point Tower, Fl. 18",
+      items:[
+        {desc:"HubSpot Sales Hub Enterprise — annual (8 seats)", qty:1, rate:19200},
+        {desc:"HubSpot Marketing Hub Professional — annual", qty:1, rate:9600},
+        {desc:"AI Voice Agent — inbound qualification build", qty:1, rate:4800},
+        {desc:"Compliance-safe call logging integration", qty:1, rate:2200},
+      ],
+      notes:"Annual contract. AI Voice Agent billed separately at $0.18/min after month 1 (2,000 free minutes included)."
+    }
+  },
+
+  qa: {
+    label: "QA / India Tech",
+    company: "Bullwork QA Labs",
+    inspiredBy: "Modeled on my Testing Bulls engagement — a full HubSpot transformation for a QA & software-testing services company.",
+    currency: "₹",
+    trend6mo: [220000, 340000, 410000, 520000, 680000, 780000],
+    stages: ["New Inquiry","Requirements Call","Scope Proposal","Pilot Sprint","Contract Sent","Active Engagement"],
+    probabilities: [10,25,45,65,85,100],
+    deals: [
+      {id:"q1",name:"Inquiry — Kestrel Fintech app QA",company:"Kestrel Fintech",value:220000,stage:0,owner:"Nirmal S."},
+      {id:"q2",name:"Inquiry — Orbital Logistics QA",company:"Orbital Logistics",value:180000,stage:0,owner:"Nirmal S."},
+      {id:"q3",name:"Requirements — Vantage Retail platform",company:"Vantage Retail",value:340000,stage:1,owner:"Nirmal S."},
+      {id:"q4",name:"Requirements — Northgate EdTech",company:"Northgate EdTech",value:265000,stage:1,owner:"Nirmal S."},
+      {id:"q5",name:"Scope — Harborline Shipping portal",company:"Harborline Shipping",value:410000,stage:2,owner:"Nirmal S."},
+      {id:"q6",name:"Pilot — Meridian Health booking app",company:"Meridian Health App",value:520000,stage:3,owner:"Nirmal S."},
+      {id:"q7",name:"Contract — Zenith Payments gateway QA",company:"Zenith Payments",value:680000,stage:4,owner:"Nirmal S."},
+      {id:"q8",name:"Active — Falcon Freight TMS",company:"Falcon Freight",value:780000,stage:5,owner:"Nirmal S."},
+    ],
+    contacts: [
+      {name:"Rakesh Mehta", role:"CTO", company:"Kestrel Fintech", email:"rakesh@kestrelfintech.example", tag:"New Inquiry", score:44},
+      {name:"Sneha Kapoor", role:"Engineering Lead", company:"Orbital Logistics", email:"sneha@orbitallogistics.example", tag:"New Inquiry", score:39},
+      {name:"Arvind Rao", role:"VP Engineering", company:"Vantage Retail", email:"arvind@vantageretail.example", tag:"Qualifying", score:66},
+      {name:"Meera Iyer", role:"Founder", company:"Northgate EdTech", email:"meera@northgateedtech.example", tag:"Qualifying", score:61},
+      {name:"Devraj Singh", role:"Director Ops", company:"Harborline Shipping", email:"devraj@harborline.example", tag:"Scoping", score:78},
+      {name:"Farhan Ali", role:"Head of Product", company:"Zenith Payments", email:"farhan@zenithpayments.example", tag:"Contract Sent", score:92},
+    ],
+    workflows: [
+      {name:"Inquiry Auto-Response", trigger:"Website inquiry form submitted", steps:["Send capability deck + case studies","Qualification call within 24 hrs","Task: follow up if no response"], active:true, note:"Next match: Kestrel Fintech, Orbital Logistics"},
+      {name:"Pilot Sprint Kickoff Checklist", trigger:"Deal enters 'Pilot Sprint'", steps:["Send kickoff form + access request","Create sprint board task in Notion","Schedule day-5 check-in"], active:true, note:"Next match: Meridian Health App"},
+      {name:"Contract Renewal Reminder", trigger:"60 days before contract end", steps:["Notify account owner","Send renewal proposal draft"], active:false, note:"Paused — no active engagements past day 60 yet"},
+    ],
+    setup: {
+      properties: [
+        {name:"Inquiry Source", desc:"Website, LinkedIn outbound, or referral — tagged at first touch."},
+        {name:"Tech Stack", desc:"The client's existing tech stack, captured on the requirements call."},
+        {name:"QA Maturity Score", desc:"The custom score property described below."},
+        {name:"Pilot Interest", desc:"Yes/No flag for whether the client is open to a paid pilot sprint."},
+      ],
+      leadCapture: [
+        {source:"Website inquiry form", desc:"Standard inbound inquiries, tagged by the service line they selected."},
+        {source:"LinkedIn outbound", desc:"Targeted outreach to engineering leaders, logged when they respond."},
+        {source:"Referral from existing client", desc:"Logged manually with the referring client tagged for attribution."},
+      ],
+      scoring: {
+        criteria: [
+          {label:"Budget range disclosed", points:20},
+          {label:"Requirements call booked", points:20},
+          {label:"Existing QA process described", points:15},
+          {label:"Enterprise company size", points:20},
+          {label:"Pilot sprint requested", points:25},
+        ],
+        exampleName: "Zenith Payments",
+        exampleBreakdown: [
+          {label:"Budget range disclosed", points:20},
+          {label:"Requirements call booked", points:20},
+          {label:"Enterprise company size", points:20},
+        ],
+      },
+      dealRule: "When QA Maturity Score reaches 40+ and the requirements call is completed, a deal is created in \"Scope Proposal\" with the estimated engagement value.",
+      attribution: [
+        {source:"Website inquiry", pct:35},
+        {source:"LinkedIn outbound", pct:30},
+        {source:"Referral", pct:25},
+        {source:"Direct / other", pct:10},
+      ],
+    },
+    quote: {
+      number:"GX-QQ-5012", client:"Bullwork QA Labs", clientAddr:"Attn: Founder's Office · Cyber Hub, Gurugram, HR",
+      items:[
+        {desc:"HubSpot Sales Hub Professional — setup + migration", qty:1, rate:65000},
+        {desc:"Pipeline & deal-stage configuration (6 stages)", qty:1, rate:28000},
+        {desc:"Automation build (3 workflows)", qty:1, rate:22000},
+        {desc:"Monthly retainer — admin & optimization", qty:1, rate:15000},
+      ],
+      notes:"Amounts in INR. 50% advance, balance on go-live. Retainer billed monthly from month 2."
+    }
+  },
+};
+
+const MIGRATION = {
+  referral: {
+    label: "Referral cleanup",
+    sourceLabel: "Oakbridge Oncology — raw referral intake export",
+    note: "Modeled on an oncology clinic engagement I handled: referral forms filled out by different front-desk staff over months, exported as one messy sheet before HubSpot migration.",
+    messy: [
+      {id:"r1", name:"dr alan patel", phone:"9876543210", email:"", company:"fairview medical", issues:["duplicate","name-casing"]},
+      {id:"r2", name:"Alan Patel, MD", phone:"(987) 654-3210", email:"a.patel@fairviewmed.example", company:"Fairview Medical Group", issues:["duplicate","phone-format"]},
+      {id:"r3", name:"DR RENEE NOLAN", phone:"987.654.9988", email:"TBD", company:"nolan family practice", issues:["duplicate","name-casing","missing-email","phone-format"]},
+      {id:"r4", name:"Renee Nolan", phone:"9876549988", email:"r.nolan@nolanfp.example", company:"Nolan Family Practice", issues:["duplicate"]},
+      {id:"r5", name:"sunrise imaging center", phone:"987-654-1122", email:"referrals@sunriseimaging.example", company:"Sunrise Imaging", issues:["duplicate","name-casing","phone-format"]},
+      {id:"r6", name:"Sunrise Imaging Ctr.", phone:"9876541122", email:"", company:"Sunrise Imaging Center", issues:["duplicate","missing-email"]},
+      {id:"r7", name:"dr grace whitfield", phone:"987 654 7788", email:"g.whitfield@wim.example", company:"whitfield internal medicine", issues:["name-casing","phone-format"]},
+      {id:"r8", name:"dr miguel ibarra", phone:"TBD", email:"m.ibarra@ifc.example", company:"Ibarra Family Clinic", issues:["duplicate","missing-phone","name-casing"]},
+      {id:"r9", name:"Miguel Ibarra MD", phone:"987-654-3345", email:"", company:"Ibarra Family Clinic", issues:["duplicate","missing-email"]},
+      {id:"r10", name:"dr hana chen", phone:"9876545566", email:"h.chen@chenfm.example", company:"Chen Family Medicine", issues:["duplicate","name-casing"]},
+      {id:"r11", name:"Hana Chen, Oncology PCP", phone:"(987) 654-5566", email:"h.chen@chenfm.example", company:"Chen Family Medicine", issues:["duplicate","phone-format"]},
+      {id:"r12", name:"community health partners", phone:"987-654-9900", email:"TBD", company:"Community Health Partners", issues:["name-casing","missing-email"]},
+      {id:"r13", name:"lakeside ob/gyn", phone:"9876542211", email:"intake@lakesideobgyn.example", company:"Lakeside OB/GYN", issues:["name-casing"]},
+      {id:"r14", name:"dr j. fenwick", phone:"987-654-0033", email:"", company:"Fenwick Pediatrics", issues:["name-casing","missing-email"]},
+      {id:"r15", name:"riverside diagnostics", phone:"TBD", email:"referrals@riversidediag.example", company:"Riverside Diagnostics", issues:["name-casing","missing-phone"]},
+    ],
+    clean: [
+      {id:"rc1", name:"Dr. Alan Patel", phone:"(987) 654-3210", email:"a.patel@fairviewmed.example", company:"Fairview Medical Group", mergedFrom:["r1","r2"], fixed:["merged 2 records","standardized phone","fixed casing"]},
+      {id:"rc2", name:"Dr. Renee Nolan", phone:"(987) 654-9988", email:"r.nolan@nolanfp.example", company:"Nolan Family Practice", mergedFrom:["r3","r4"], fixed:["merged 2 records","recovered missing email","standardized phone"]},
+      {id:"rc3", name:"Sunrise Imaging Center", phone:"(987) 654-1122", email:"referrals@sunriseimaging.example", company:"Sunrise Imaging Center", mergedFrom:["r5","r6"], fixed:["merged 2 records","standardized phone","standardized name"]},
+      {id:"rc4", name:"Dr. Grace Whitfield", phone:"(987) 654-7788", email:"g.whitfield@wim.example", company:"Whitfield Internal Medicine", mergedFrom:["r7"], fixed:["fixed casing","standardized phone"]},
+      {id:"rc5", name:"Dr. Miguel Ibarra", phone:"(987) 654-3345", email:"m.ibarra@ifc.example", company:"Ibarra Family Clinic", mergedFrom:["r8","r9"], fixed:["merged 2 records","recovered missing phone"]},
+      {id:"rc6", name:"Dr. Hana Chen", phone:"(987) 654-5566", email:"h.chen@chenfm.example", company:"Chen Family Medicine", mergedFrom:["r10","r11"], fixed:["merged 2 records","standardized phone"]},
+      {id:"rc7", name:"Community Health Partners", phone:"(987) 654-9900", email:"— flagged for follow-up", company:"Community Health Partners", mergedFrom:["r12"], fixed:["fixed casing","email flagged, not fabricated"]},
+      {id:"rc8", name:"Lakeside OB/GYN", phone:"(987) 654-2211", email:"intake@lakesideobgyn.example", company:"Lakeside OB/GYN", mergedFrom:["r13"], fixed:["standardized phone"]},
+      {id:"rc9", name:"Dr. J. Fenwick", phone:"(987) 654-0033", email:"— flagged for follow-up", company:"Fenwick Pediatrics", mergedFrom:["r14"], fixed:["fixed casing","email flagged, not fabricated"]},
+      {id:"rc10", name:"Riverside Diagnostics", phone:"— flagged for follow-up", email:"referrals@riversidediag.example", company:"Riverside Diagnostics", mergedFrom:["r15"], fixed:["fixed casing","phone flagged, not fabricated"]},
+    ]
+  },
+  broker: {
+    label: "Broker database",
+    sourceLabel: "Regional broker contact list — MLS export + LinkedIn export + manual entries",
+    note: "Modeled on a commercial real-estate broker database migration: three separate export sources merged into one sheet, the way they usually arrive before we touch them.",
+    messy: [
+      {id:"b1", name:"John Marsh", phone:"201-555-0143", email:"jmarsh@marshcre.example", company:"Marsh Commercial RE", issues:["duplicate","phone-format"]},
+      {id:"b2", name:"John T. Marsh", phone:"2015550143", email:"", company:"Marsh CRE", issues:["duplicate","missing-email"]},
+      {id:"b3", name:"SANDRA OKONKWO", phone:"(973) 555-0199", email:"sandra.o@metrobrokers.example", company:"metro brokers llc", issues:["duplicate","name-casing"]},
+      {id:"b4", name:"Sandra Okonkwo", phone:"973-555-0199", email:"sandra.o@metrobrokers.example", company:"Metro Brokers LLC", issues:["duplicate","phone-format"]},
+      {id:"b5", name:"raj patel", phone:"TBD", email:"raj@patelrealty.example", company:"Patel Realty Group", issues:["duplicate","missing-phone","name-casing"]},
+      {id:"b6", name:"Raj Patel", phone:"908.555.0177", email:"raj@patelrealty.example", company:"Patel Realty Group", issues:["duplicate","phone-format"]},
+      {id:"b7", name:"lisa chen-wu", phone:"732-555-0122", email:"N/A", company:"Chen-Wu & Associates", issues:["name-casing","missing-email"]},
+      {id:"b8", name:"derekholloway", phone:"(609) 555-0188", email:"d.holloway@hollowaycre.example", company:"Holloway CRE", issues:["duplicate","name-casing"]},
+      {id:"b9", name:"Derek  Holloway", phone:"6095550188", email:"", company:"Holloway Commercial Real Estate", issues:["duplicate","missing-email","phone-format"]},
+      {id:"b10", name:"maria santos", phone:"551-555-0166", email:"maria.santos@santosbrokerage.example", company:"Santos Brokerage", issues:["name-casing"]},
+      {id:"b11", name:"TONY RICCI", phone:"TBD", email:"tony@riccicommercial.example", company:"Ricci Commercial", issues:["missing-phone","name-casing"]},
+      {id:"b12", name:"george o'brien", phone:"862-555-0134", email:"", company:"O'Brien Realty Partners", issues:["duplicate","name-casing","missing-email"]},
+      {id:"b13", name:"George OBrien", phone:"862.555.0134", email:"george@obrienrealty.example", company:"OBrien Realty Partners", issues:["duplicate","phone-format"]},
+      {id:"b14", name:"priya menon", phone:"201-555-0155", email:"priya@menoncre.example", company:"Menon Commercial", issues:["name-casing"]},
+      {id:"b15", name:"wei zhang", phone:"N/A", email:"wei.zhang@zhangbrokerage.example", company:"Zhang Brokerage", issues:["missing-phone","name-casing"]},
+    ],
+    clean: [
+      {id:"bc1", name:"John Marsh", phone:"(201) 555-0143", email:"jmarsh@marshcre.example", company:"Marsh Commercial RE", mergedFrom:["b1","b2"], fixed:["merged 2 records","standardized phone"]},
+      {id:"bc2", name:"Sandra Okonkwo", phone:"(973) 555-0199", email:"sandra.o@metrobrokers.example", company:"Metro Brokers LLC", mergedFrom:["b3","b4"], fixed:["merged 2 records","fixed casing","standardized phone"]},
+      {id:"bc3", name:"Raj Patel", phone:"(908) 555-0177", email:"raj@patelrealty.example", company:"Patel Realty Group", mergedFrom:["b5","b6"], fixed:["merged 2 records","recovered missing phone"]},
+      {id:"bc4", name:"Lisa Chen-Wu", phone:"(732) 555-0122", email:"— flagged for follow-up", company:"Chen-Wu & Associates", mergedFrom:["b7"], fixed:["fixed casing","email flagged, not fabricated"]},
+      {id:"bc5", name:"Derek Holloway", phone:"(609) 555-0188", email:"d.holloway@hollowaycre.example", company:"Holloway Commercial Real Estate", mergedFrom:["b8","b9"], fixed:["merged 2 records","fixed double-space name","standardized phone"]},
+      {id:"bc6", name:"Maria Santos", phone:"(551) 555-0166", email:"maria.santos@santosbrokerage.example", company:"Santos Brokerage", mergedFrom:["b10"], fixed:["fixed casing"]},
+      {id:"bc7", name:"Tony Ricci", phone:"— flagged for follow-up", email:"tony@riccicommercial.example", company:"Ricci Commercial", mergedFrom:["b11"], fixed:["fixed casing","phone flagged, not fabricated"]},
+      {id:"bc8", name:"George O'Brien", phone:"(862) 555-0134", email:"george@obrienrealty.example", company:"OBrien Realty Partners", mergedFrom:["b12","b13"], fixed:["merged 2 records","restored apostrophe","standardized phone"]},
+      {id:"bc9", name:"Priya Menon", phone:"(201) 555-0155", email:"priya@menoncre.example", company:"Menon Commercial", mergedFrom:["b14"], fixed:["fixed casing"]},
+      {id:"bc10", name:"Wei Zhang", phone:"— flagged for follow-up", email:"wei.zhang@zhangbrokerage.example", company:"Zhang Brokerage", mergedFrom:["b15"], fixed:["fixed casing","phone flagged, not fabricated"]},
+    ]
+  }
+};
+
+const INTEGRATIONS = [
+  {from:"Website / Typeform", to:"HubSpot", action:"lead capture", status:"live",
+   desc:"New form submissions create or update a contact instantly, tagged by source campaign, with no manual entry.",
+   tool:"Zapier", synced:"1,240 leads / mo", lastSync:"2 min ago"},
+  {from:"HubSpot", to:"Interakt (WhatsApp)", action:"welcome + reminders", status:"live",
+   desc:"New contacts get an automatic WhatsApp welcome message; appointment and payment reminders go out on schedule, all logged back to the contact timeline.",
+   tool:"Make.com", synced:"890 messages / mo", lastSync:"11 min ago"},
+  {from:"Inbound Call", to:"CRM", action:"AI qualification", status:"live",
+   desc:"An AI Voice Agent answers, asks qualifying questions, and logs the transcript, intent and lead score straight to the CRM record.",
+   tool:"AI Voice Agent", synced:"340 calls / mo", lastSync:"just now"},
+  {from:"Google Sheets", to:"CRM + Dashboards", action:"two-way sync", status:"live",
+   desc:"Operational data entered in Sheets (the way field teams prefer) mirrors into the CRM and feeds live Looker Studio dashboards.",
+   tool:"Make.com", synced:"6 linked sheets", lastSync:"4 min ago"},
+  {from:"CRM", to:"OpenAI API", action:"lead scoring & enrichment", status:"live",
+   desc:"New leads are enriched and scored by an AI assistant before they hit a rep's queue, cutting time spent on unqualified records.",
+   tool:"n8n", synced:"~410 leads scored / mo", lastSync:"6 min ago"},
+  {from:"EHR (Epic / Kareo / AdvancedMD)", to:"CRM", action:"referral & patient sync", status:"live",
+   desc:"Referral and intake data from clinic EHR systems flows into the CRM so front-desk and outreach teams work off one record.",
+   tool:"Custom API bridge", synced:"~1,100 records / mo", lastSync:"18 min ago"},
+  {from:"Salesforce", to:"Zoho CRM", action:"dedup & migration bridge", status:"paused",
+   desc:"A one-time (re-runnable) bridge used during platform migrations to deduplicate and move historical records across systems.",
+   tool:"Custom script", synced:"used on request", lastSync:"—"},
+];
+
+const PORTAL_PREVIEW = {
+  companies: [
+    {name:"Fairview Medical Group", industry:"Healthcare", contacts:3, openValue:"$4,200"},
+    {name:"Sunrise Imaging Center", industry:"Healthcare", contacts:2, openValue:"$5,100"},
+    {name:"Anchor Health Group", industry:"B2B SaaS", contacts:2, openValue:"$21,000"},
+    {name:"Solstice Health App", industry:"B2B SaaS", contacts:1, openValue:"$16,800"},
+    {name:"Meridian Capital Advisors", industry:"Financial Services", contacts:6, openValue:"$2.65M"},
+    {name:"Zenith Payments", industry:"QA / India Tech", contacts:2, openValue:"₹680,000"},
+    {name:"Vantage Retail", industry:"QA / India Tech", contacts:1, openValue:"₹340,000"},
+  ],
+  record: {
+    name:"Dr. Hana Chen", role:"Oncology PCP", company:"Chen Family Medicine",
+    email:"h.chen@chenfm.example", phone:"(987) 654-5566", score:96,
+    properties:[
+      {label:"Referral Source", value:"Existing physician relationship"},
+      {label:"Insurance Verified", value:"Yes"},
+      {label:"Records Received", value:"Within 48 hours"},
+      {label:"Patient Intake Score", value:"96"},
+    ],
+    timeline:[
+      {date:"Jun 2", event:"Referral form submitted"},
+      {date:"Jun 2", event:"Insurance verified by front desk"},
+      {date:"Jun 3", event:"Records received from Chen Family Medicine"},
+      {date:"Jun 4", event:"Consult scheduled — auto deal created"},
+      {date:"Jun 4", event:"Welcome email sent"},
+    ],
+    deal: {name:"Referral — Dr. Chen (Oncology PCP)", value:"$7,400", stage:"Active Patient"},
+  },
+  tasks: [
+    {label:"Call Sunrise Imaging re: missing records", due:"Tomorrow", done:false},
+    {label:"Send proposal follow-up to Zenith Payments", due:"Today", done:false},
+    {label:"Review Q3 automation performance", due:"In 3 days", done:false},
+    {label:"Confirm insurance for Lakeside OB/GYN referral", due:"Yesterday", done:true},
+  ],
+  meetings: [
+    {title:"Discovery call — Marco Andretti", time:"Thu · 10:00 AM"},
+    {title:"Pilot kickoff — Meridian Health App", time:"Fri · 2:00 PM"},
+    {title:"Portfolio review — Tomas Alvarado", time:"Mon · 11:30 AM"},
+  ],
+  tickets: [
+    {id:"104", subject:"Duplicate contact showing in pipeline", status:"open"},
+    {id:"103", subject:"WhatsApp message not logging to CRM", status:"pending"},
+    {id:"102", subject:"Deal stage not updating on drag", status:"pending"},
+    {id:"101", subject:"Quote PDF formatting issue", status:"closed"},
+  ],
+  ticketThread: {
+    subject:"WhatsApp message not logging to CRM", status:"pending",
+    messages:[
+      {from:"Client", text:"A WhatsApp reply came in this morning but I don't see it on the contact timeline."},
+      {from:"Nirmal", text:"Checking the Interakt \u2192 Make.com scenario now \u2014 looks like it stalled on a rate limit around 9am."},
+      {from:"Nirmal", text:"Re-ran the scenario and backfilled the missing message. Adding a retry step so this doesn't happen again."},
+    ]
+  },
+  campaigns: [
+    {name:"Referral Partner Newsletter — Q3", sent:420, opened:61, clicked:18, replied:4},
+    {name:"Trial Activation Nurture — Week 1", sent:180, opened:54, clicked:22, replied:9},
+    {name:"Portfolio Review Reminder", sent:65, opened:78, clicked:31, replied:12},
+    {name:"QA Pilot Sprint Invite", sent:95, opened:59, clicked:26, replied:7},
+  ],
+  forms: [
+    {name:"Referral Intake Form", page:"/refer-a-patient", submissions:38, rate:24},
+    {name:"Free Trial Signup", page:"/trial", submissions:210, rate:12},
+    {name:"Book a Portfolio Review", page:"/advisors", submissions:47, rate:19},
+    {name:"QA Capability Inquiry", page:"/contact", submissions:29, rate:15},
+  ],
+  reportsTrend: [12, 18, 15, 24, 21, 30],
+  reportsBars: [
+    {label:"New", value:13},{label:"Scheduled", value:11},{label:"Completed", value:9},
+    {label:"Proposed", value:6},{label:"Won", value:4},
+  ],
+};
+
+const NGO_PROJECT = {
+  name: "NGO Community Operating System",
+  tagline: "A real, delivered project — not a fictional composite like the builds above.",
+  overview: "A ground-up operations system for a community-focused NGO, built around Google Sheets instead of a traditional CRM — because that's the tool their field staff already trusted. Nine linked sheets act as the database, Make.com handles the automation layer, WhatsApp (via Interakt) is the primary communication channel with the community, and an OpenAI-powered assistant helps staff draft responses and pull answers out of the data without digging through tabs.",
+  stack: ["Google Sheets","Make.com","Interakt (WhatsApp Business API)","OpenAI API","Looker Studio"],
+  modules: [
+    {name:"Beneficiary Registry", desc:"Central record of every individual and household the NGO supports."},
+    {name:"Volunteer Roster", desc:"Volunteer availability, assigned areas, and activity history."},
+    {name:"Field Visit Log", desc:"Structured entries from field staff after each community visit."},
+    {name:"Case Management", desc:"Open/closed case tracking for individual support requests."},
+    {name:"Donation & Resource Tracker", desc:"Incoming donations and resource allocation by program."},
+    {name:"Event & Camp Calendar", desc:"Scheduling for community events, health camps and drives."},
+    {name:"Inventory & Supplies", desc:"Stock levels for distributed supplies across locations."},
+    {name:"Attendance Log", desc:"Attendance tracking for recurring programs and camps."},
+    {name:"Grievance Redressal", desc:"Intake and resolution tracking for community complaints."},
+    {name:"Impact Metrics", desc:"Rolled-up numbers feeding the Looker Studio dashboards."},
+  ],
+  flow: ["WhatsApp message from community member","Interakt receives & routes it","Make.com logs it to the right Sheet module","OpenAI Assistant drafts a suggested reply","Staff reviews and sends from Interakt"],
+  deliverables: [
+    "9 linked Google Sheets forming the full operational database",
+    "10 operational modules covering the NGO's day-to-day workflows",
+    "Make.com automation connecting Sheets, WhatsApp and the AI assistant",
+    "Interakt WhatsApp Business API setup for two-way community communication",
+    "OpenAI API assistant for drafting replies and answering data questions",
+    "Looker Studio dashboards for leadership-level reporting",
+    "Full documentation set: PPTX walkthrough, DOCX operations manual, HTML quick-reference",
+  ],
+};
+
+const VERTICAL_ORDER = ["healthcare","saas","finance","qa"];
+const TOOL_TABS = ["migration","integrations","preview"];
+const SECTIONS = [
+  {id:"dashboard", label:"Dashboard"},
+  {id:"setup", label:"Setup Walkthrough"},
+  {id:"pipeline", label:"Pipeline"},
+  {id:"contacts", label:"Contacts"},
+  {id:"workflows", label:"Workflows"},
+  {id:"forecast", label:"Forecast"},
+];
+
+let state = { vertical: "healthcare", section: "dashboard" };
+
+/* ============================= HELPERS ============================= */
+function fmt(v, currency){
+  const c = currency || "$";
+  if (c === "₹") return "₹" + v.toLocaleString("en-IN");
+  return "$" + v.toLocaleString("en-US");
+}
+function stageTotals(v){
+  return v.stages.map((s,i)=> v.deals.filter(d=>d.stage===i).reduce((a,d)=>a+d.value,0));
+}
+function stageCounts(v){
+  return v.stages.map((s,i)=> v.deals.filter(d=>d.stage===i).length);
+}
+function weightedForecast(v){
+  return v.deals.reduce((a,d)=> a + d.value * (v.probabilities[d.stage]/100), 0);
+}
+function showToast(msg){
+  const t = document.getElementById("toast");
+  t.textContent = msg;
+  t.classList.add("show");
+  clearTimeout(showToast._h);
+  showToast._h = setTimeout(()=> t.classList.remove("show"), 2200);
+}
+
+/* ============================= RENDER: TICKER ============================= */
+function renderTicker(){
+  const totalDeals = VERTICAL_ORDER.reduce((a,k)=>a+VERTICALS[k].deals.length,0);
+  const totalActiveWf = VERTICAL_ORDER.reduce((a,k)=>a+VERTICALS[k].workflows.filter(w=>w.active).length,0);
+  const totalWf = VERTICAL_ORDER.reduce((a,k)=>a+VERTICALS[k].workflows.length,0);
+  document.getElementById("ticker").innerHTML = `
+    <span class="item"><span class="dot"></span><b>Live workspace</b></span>
+    <span class="item">${VERTICAL_ORDER.length} builds running</span>
+    <span class="item">${totalDeals} open records tracked</span>
+    <span class="item">${totalActiveWf}/${totalWf} automations active</span>
+    <span class="item">${INTEGRATIONS.filter(i=>i.status==='live').length}/${INTEGRATIONS.length} integrations live</span>
+    <span class="item">all data fictional</span>
+  `;
+}
+
+/* ============================= RENDER: NAV ============================= */
+function renderVerticalTabs(){
+  const wrap = document.getElementById("verticalTabs");
+  const industryTabs = VERTICAL_ORDER.map((k,i)=>{
+    const v = VERTICALS[k];
+    return `<button class="v-tab ${k===state.vertical?'active':''}" data-v="${k}">
+      <span class="n">0${i+1}</span> ${v.label}
+    </button>`;
+  }).join("");
+  const toolLabels = {migration:"Migration", integrations:"Integrations", preview:"Full Portal Preview"};
+  const toolTabs = TOOL_TABS.map(k=>`
+    <button class="v-tab tool ${k===state.vertical?'active':''}" data-v="${k}">
+      <span class="n">▸</span> ${toolLabels[k]}
+    </button>
+  `).join("");
+  wrap.innerHTML = industryTabs + toolTabs;
+  wrap.querySelectorAll(".v-tab").forEach(btn=>{
+    btn.addEventListener("click", ()=> navigate(btn.dataset.v, state.section));
+  });
+  const caption = document.getElementById("verticalCaption");
+  if (VERTICALS[state.vertical]){
+    caption.textContent = "★ " + VERTICALS[state.vertical].inspiredBy;
+  } else if (state.vertical === "migration"){
+    caption.textContent = "★ Two migrations, shown honestly — pick a scenario below.";
+  } else if (state.vertical === "integrations"){
+    caption.textContent = "★ The tools I connect behind the CRM — live, in production, across client builds.";
+  } else if (state.vertical === "preview"){
+    caption.textContent = "★ Concept mockups, not wired to live data like the tabs above — a preview of what a full build includes.";
+  }
+}
+
+function renderSectionTabs(){
+  const wrap = document.getElementById("sectionTabs");
+  if (TOOL_TABS.includes(state.vertical)){
+    wrap.style.display = "none";
+    wrap.innerHTML = "";
+    return;
+  }
+  wrap.style.display = "";
+  wrap.innerHTML = SECTIONS.map(s=>`
+    <button class="s-tab ${s.id===state.section?'active':''}" data-s="${s.id}">${s.label}</button>
+  `).join("");
+  wrap.querySelectorAll(".s-tab").forEach(btn=>{
+    btn.addEventListener("click", ()=> navigate(state.vertical, btn.dataset.s));
+  });
+}
+
+/* ============================= CHART HELPERS ============================= */
+const CHART_COLORS = ["#E5A335","#D48A2E","#4FD6C4","#3FB8AE","#7C9CF0","#5A78D0"];
+
+function buildDonutSVG(values, currency){
+  const total = values.reduce((a,b)=>a+b,0) || 1;
+  const r = 52, cx = 60, cy = 60, circ = 2*Math.PI*r;
+  let offset = 0;
+  const segs = values.map((v,i)=>{
+    const frac = v/total;
+    const dash = Math.max(frac*circ, v>0?2:0);
+    const seg = `<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="${CHART_COLORS[i%CHART_COLORS.length]}"
+      stroke-width="16" stroke-dasharray="${dash} ${circ-dash}" stroke-dashoffset="${-offset}" transform="rotate(-90 ${cx} ${cy})"/>`;
+    offset += dash;
+    return seg;
+  }).join("");
+  return `<svg width="120" height="120" viewBox="0 0 120 120">${segs}
+    <circle cx="${cx}" cy="${cy}" r="34" fill="var(--bg-panel)"/>
+    <text x="${cx}" y="${cy-2}" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#98A1C4">total</text>
+    <text x="${cx}" y="${cy+13}" text-anchor="middle" font-family="Fraunces, serif" font-size="13" fill="#E9ECF6">${fmt(total, currency).length>9? fmt(total,currency).slice(0, 8)+'…' : fmt(total, currency)}</text>
+  </svg>`;
+}
+
+function buildTrendSVG(values){
+  const w = 560, h = 140, pad = 10;
+  const max = Math.max(...values, 1);
+  const min = Math.min(...values, 0);
+  const range = (max-min) || 1;
+  const stepX = (w - pad*2) / (values.length-1);
+  const pts = values.map((v,i)=>{
+    const x = pad + i*stepX;
+    const y = h - pad - ((v-min)/range)*(h-pad*2);
+    return [x,y];
+  });
+  const line = pts.map((p,i)=> (i===0?"M":"L")+p[0].toFixed(1)+","+p[1].toFixed(1)).join(" ");
+  const area = line + ` L${pts[pts.length-1][0].toFixed(1)},${h-pad} L${pts[0][0].toFixed(1)},${h-pad} Z`;
+  const dots = pts.map(p=>`<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="3.5" fill="#E5A335"/>`).join("");
+  return `<svg width="100%" height="${h}" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" style="overflow:visible;">
+    <defs><linearGradient id="trendFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4FD6C4" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#4FD6C4" stop-opacity="0"/>
+    </linearGradient></defs>
+    <path d="${area}" fill="url(#trendFill)"/>
+    <path d="${line}" fill="none" stroke="#4FD6C4" stroke-width="2.5"/>
+    ${dots}
+  </svg>`;
+}
+
+/* ============================= RENDER: DASHBOARD ============================= */
+function renderDashboard(){
+  const v = VERTICALS[state.vertical];
+  const totals = stageTotals(v);
+  const counts = stageCounts(v);
+  const openValue = v.deals.reduce((a,d)=>a+d.value,0);
+  const wonValue = totals[totals.length-1];
+  const wf = weightedForecast(v);
+  const activeWf = v.workflows.filter(w=>w.active).length;
+  const maxTotal = Math.max(...totals, 1);
+
+  document.getElementById("view-dashboard").innerHTML = `
+    <div class="kpi-grid">
+      <div class="kpi"><div class="label">${v.company}</div><div class="value">${v.deals.length} records</div><div class="delta up">live pipeline</div></div>
+      <div class="kpi"><div class="label">Total open value</div><div class="value">${fmt(openValue, v.currency)}</div><div class="delta up">↑ across ${v.stages.length} stages</div></div>
+      <div class="kpi"><div class="label">Weighted forecast</div><div class="value">${fmt(Math.round(wf), v.currency)}</div><div class="delta up">stage-probability adjusted</div></div>
+      <div class="kpi"><div class="label">Automations running</div><div class="value">${activeWf}/${v.workflows.length}</div><div class="delta ${activeWf===v.workflows.length?'up':'down'}">${activeWf===v.workflows.length?'all active':'one paused'}</div></div>
+    </div>
+
+    <div class="chart-row">
+      <div class="chart-panel">
+        <h3>Value by stage</h3>
+        <div class="hint">Live split of the open pipeline.</div>
+        <div class="donut-body">
+          ${buildDonutSVG(totals, v.currency)}
+          <div class="donut-legend">
+            ${v.stages.map((s,i)=>`
+              <div class="li"><span class="sw" style="background:${CHART_COLORS[i%CHART_COLORS.length]}"></span>${s}<span class="pct">${totals.reduce((a,b)=>a+b,0)>0 ? Math.round(totals[i]/totals.reduce((a,b)=>a+b,0)*100) : 0}%</span></div>
+            `).join("")}
+          </div>
+        </div>
+      </div>
+      <div class="chart-panel">
+        <h3>6-month closed value trend</h3>
+        <div class="hint">Illustrative growth trend for ${v.company}.</div>
+        ${buildTrendSVG(v.trend6mo)}
+        <div class="trend-caption"><span>6 months ago · ${fmt(v.trend6mo[0], v.currency)}</span><span>Last month · ${fmt(v.trend6mo[v.trend6mo.length-1], v.currency)}</span></div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h3>Pipeline by stage</h3>
+      <div class="hint">Reflects the live board below — drag a deal in Pipeline and this recalculates.</div>
+      <div class="stagebars">
+        ${v.stages.map((s,i)=>`
+          <div class="stagebar-row">
+            <div class="name">${s}</div>
+            <div class="stagebar-track"><div class="stagebar-fill" style="width:${(totals[i]/maxTotal*100).toFixed(0)}%"></div></div>
+            <div class="val">${fmt(totals[i], v.currency)} · ${counts[i]}</div>
+          </div>
+        `).join("")}
+      </div>
+    </div>
+  `;
+}
+
+/* ============================= RENDER: SETUP WALKTHROUGH ============================= */
+function renderSetup(){
+  const v = VERTICALS[state.vertical];
+  const s = v.setup;
+  const runningTotal = s.scoring.exampleBreakdown.reduce((a,b)=>a+b.points,0);
+
+  document.getElementById("view-setup").innerHTML = `
+    <div class="panel">
+      <h3>How ${v.company}'s CRM was actually built</h3>
+      <div class="hint">The five-step implementation behind the live dashboard — data model, capture, scoring, deal logic, and attribution.</div>
+    </div>
+
+    <div class="setup-step">
+      <div class="setup-step-head"><span class="step-num">1</span><h3>Data Implementation</h3></div>
+      <div class="property-list">
+        ${s.properties.map(p=>`
+          <div class="property-chip">
+            <div class="p-name">${p.name}</div>
+            <div class="p-desc">${p.desc}</div>
+          </div>
+        `).join("")}
+      </div>
+    </div>
+
+    <div class="setup-step">
+      <div class="setup-step-head"><span class="step-num">2</span><h3>Lead Capture</h3></div>
+      <div class="capture-list">
+        ${s.leadCapture.map(c=>`
+          <div class="capture-source">
+            <span class="c-icon">◆</span>
+            <div>
+              <div class="c-name">${c.source}</div>
+              <div class="c-desc">${c.desc}</div>
+            </div>
+          </div>
+        `).join("")}
+      </div>
+    </div>
+
+    <div class="setup-step">
+      <div class="setup-step-head"><span class="step-num">3</span><h3>Lead Scoring Model</h3></div>
+      <table class="scoring-table">
+        ${s.scoring.criteria.map(c=>`
+          <tr><td>${c.label}</td><td class="${c.points>0?'pos':'neg'}">${c.points>0?'+':''}${c.points}</td></tr>
+        `).join("")}
+      </table>
+      <div class="score-example">
+        <div class="se-title">Worked example — ${s.scoring.exampleName}</div>
+        ${s.scoring.exampleBreakdown.map(b=>`
+          <div class="se-row"><span>${b.label}</span><span>+${b.points}</span></div>
+        `).join("")}
+        <div class="se-total"><span>Running score</span><span>${runningTotal}</span></div>
+      </div>
+    </div>
+
+    <div class="setup-step">
+      <div class="setup-step-head"><span class="step-num">4</span><h3>Deal Creation Logic</h3></div>
+      <div class="rule-box">
+        <div class="r-label">Automation rule</div>
+        ${s.dealRule}
+      </div>
+    </div>
+
+    <div class="setup-step">
+      <div class="setup-step-head"><span class="step-num">5</span><h3>Source of Lead Tracking</h3></div>
+      <div class="hint" style="margin-bottom:16px;">Where ${v.company}'s deals actually come from, by original source.</div>
+      ${s.attribution.map((a,i)=>`
+        <div class="attr-row">
+          <div class="a-name">${a.source}</div>
+          <div class="attr-track"><div class="attr-fill" style="width:${a.pct}%;background:${CHART_COLORS[i%CHART_COLORS.length]}"></div></div>
+          <div class="a-pct">${a.pct}%</div>
+        </div>
+      `).join("")}
+    </div>
+  `;
+}
+
+/* ============================= RENDER: PIPELINE ============================= */
+function renderPipeline(){
+  const v = VERTICALS[state.vertical];
+  const totals = stageTotals(v);
+  const html = `
+    <div class="panel" style="padding-bottom:8px;">
+      <h3>${v.company} — deal pipeline</h3>
+      <div class="hint">Drag any card to another stage. Totals update immediately and feed the Dashboard and Forecast tabs.</div>
+    </div>
+    <div class="pipeline-wrap">
+      <div class="board" id="board">
+        ${v.stages.map((s,i)=>`
+          <div class="column" data-stage="${i}">
+            <div class="column-head"><span>${s}</span><span class="amt">${fmt(totals[i], v.currency)}</span></div>
+            ${v.deals.filter(d=>d.stage===i).map(d=>`
+              <div class="deal-card" draggable="true" data-id="${d.id}">
+                <div class="dname">${d.name}</div>
+                <div class="dco">${d.company}</div>
+                <div class="dval">${fmt(d.value, v.currency)}</div>
+                <div class="downer">${d.owner}</div>
+              </div>
+            `).join("")}
+          </div>
+        `).join("")}
+      </div>
+    </div>
+  `;
+  document.getElementById("view-pipeline").innerHTML = html;
+  wireDragDrop(v);
+}
+
+function wireDragDrop(v){
+  const board = document.getElementById("board");
+  let draggedId = null;
+  board.querySelectorAll(".deal-card").forEach(card=>{
+    card.addEventListener("dragstart", e=>{
+      draggedId = card.dataset.id;
+      card.classList.add("dragging");
+      e.dataTransfer.effectAllowed = "move";
+    });
+    card.addEventListener("dragend", ()=> card.classList.remove("dragging"));
+  });
+  board.querySelectorAll(".column").forEach(col=>{
+    col.addEventListener("dragover", e=>{ e.preventDefault(); col.classList.add("dragover"); });
+    col.addEventListener("dragleave", ()=> col.classList.remove("dragover"));
+    col.addEventListener("drop", e=>{
+      e.preventDefault();
+      col.classList.remove("dragover");
+      const newStage = parseInt(col.dataset.stage,10);
+      const deal = v.deals.find(d=>d.id===draggedId);
+      if (deal && deal.stage !== newStage){
+        deal.stage = newStage;
+        showToast("Moved to \u201c" + v.stages[newStage] + "\u201d \u2014 dashboard & forecast recalculated");
+        renderPipeline();
+      }
+    });
+  });
+}
+
+/* ============================= RENDER: CONTACTS ============================= */
+function scoreClass(s){ return s>=80?"high":s>=55?"med":"low"; }
+
+function renderContacts(){
+  const v = VERTICALS[state.vertical];
+  const isFinance = state.vertical === "finance";
+  document.getElementById("view-contacts").innerHTML = `
+    <div class="contacts-toolbar">
+      <input type="text" id="contactSearch" placeholder="Search contacts or company…">
+    </div>
+    <div class="panel" style="padding:0;overflow:hidden;">
+      <table class="contacts">
+        <thead><tr>
+          <th>Name</th><th>Role</th><th>Company</th><th>Email</th><th>${isFinance?"AUM":"Tag"}</th><th>Score</th>
+        </tr></thead>
+        <tbody id="contactsBody"></tbody>
+      </table>
+    </div>
+  `;
+  const renderRows = (filter="")=>{
+    const f = filter.toLowerCase();
+    const rows = v.contacts.filter(c=> (c.name+c.company).toLowerCase().includes(f));
+    document.getElementById("contactsBody").innerHTML = rows.map(c=>`
+      <tr>
+        <td>${c.name}</td>
+        <td>${c.role}</td>
+        <td>${c.company}</td>
+        <td class="mono" style="color:var(--text-faint);font-size:11.5px;">${c.email}</td>
+        <td>${isFinance ? `<span class="mono">${c.aum}</span>` : `<span class="tag">${c.tag}</span>`}</td>
+        <td class="score ${scoreClass(c.score)}">${c.score}</td>
+      </tr>
+    `).join("") || `<tr><td colspan="6" style="color:var(--text-faint);padding:20px 12px;">No contacts match "${filter}"</td></tr>`;
+  };
+  renderRows();
+  document.getElementById("contactSearch").addEventListener("input", e=> renderRows(e.target.value));
+}
+
+/* ============================= RENDER: WORKFLOWS ============================= */
+function renderWorkflows(){
+  const v = VERTICALS[state.vertical];
+  document.getElementById("view-workflows").innerHTML = `
+    <div class="panel" style="margin-bottom:24px;">
+      <h3>Active automations — ${v.company}</h3>
+      <div class="hint">Flip a workflow off to see it grey out. This mirrors how these run inside HubSpot/GoHighLevel workflow builders.</div>
+    </div>
+    ${v.workflows.map((w,i)=>`
+      <div class="workflow ${w.active?'':'off'}" data-i="${i}">
+        <div class="workflow-head">
+          <span class="wname">${w.name}</span>
+          <label class="switch">
+            <input type="checkbox" ${w.active?'checked':''} data-toggle="${i}">
+            <span class="slider"></span>
+          </label>
+        </div>
+        <div class="chain">
+          <span class="chip trigger">⚡ ${w.trigger}</span>
+          ${w.steps.map(s=>`<span class="arrow">→</span><span class="chip">${s}</span>`).join("")}
+        </div>
+        <div class="note">${w.note}</div>
+      </div>
+    `).join("")}
+  `;
+  document.querySelectorAll('[data-toggle]').forEach(inp=>{
+    inp.addEventListener("change", e=>{
+      const i = parseInt(e.target.dataset.toggle,10);
+      v.workflows[i].active = e.target.checked;
+      showToast(v.workflows[i].active ? "Automation turned on" : "Automation paused");
+      renderWorkflows();
+      renderTicker();
+    });
+  });
+}
+
+/* ============================= RENDER: QUOTE ============================= */
+function renderQuote(){
+  const v = VERTICALS[state.vertical];
+  const q = v.quote;
+  const total = q.items.reduce((a,it)=>a+it.qty*it.rate,0);
+  document.getElementById("view-quote").innerHTML = `
+    <div class="quote-doc" id="quoteDoc">
+      <div class="qhead">
+        <div class="qbrand">Nirmal Singh — HubSpot Consultant</div>
+        <div class="qmeta">Quote #${q.number}<br>Issued: 15 Jul 2026<br>Valid 30 days</div>
+      </div>
+      <div class="qto"><strong>Prepared for:</strong><br>${q.client}<br>${q.clientAddr}</div>
+      <table>
+        <thead><tr><th>Item</th><th style="text-align:right">Qty</th><th style="text-align:right">Rate</th><th style="text-align:right">Amount</th></tr></thead>
+        <tbody>
+          ${q.items.map(it=>`
+            <tr><td>${it.desc}</td><td style="text-align:right">${it.qty}</td>
+            <td style="text-align:right">${fmt(it.rate, v.currency)}</td>
+            <td style="text-align:right">${fmt(it.qty*it.rate, v.currency)}</td></tr>
+          `).join("")}
+        </tbody>
+      </table>
+      <div class="qtotal"><span>Total</span><span><strong>${fmt(total, v.currency)}</strong></span></div>
+      <div class="qnote">${q.notes}<br>All figures illustrative — fictional client.</div>
+    </div>
+    <button class="print-btn" id="printBtn">Print / Save as PDF</button>
+  `;
+  document.getElementById("printBtn").addEventListener("click", ()=>{
+    document.getElementById("view-quote").classList.add("printing");
+    window.print();
+    setTimeout(()=> document.getElementById("view-quote").classList.remove("printing"), 500);
+  });
+}
+
+/* ============================= RENDER: FORECAST ============================= */
+function renderForecast(){
+  const v = VERTICALS[state.vertical];
+  const totals = stageTotals(v);
+  const openValue = v.deals.reduce((a,d)=>a+d.value,0);
+  const wf = weightedForecast(v);
+  const maxWeighted = Math.max(...v.stages.map((s,i)=> totals[i]*(v.probabilities[i]/100)), 1);
+
+  document.getElementById("view-forecast").innerHTML = `
+    <div class="forecast-summary">
+      <div class="f-stat"><div class="label">Open pipeline</div><div class="value">${fmt(openValue, v.currency)}</div></div>
+      <div class="f-stat"><div class="label">Weighted forecast</div><div class="value">${fmt(Math.round(wf), v.currency)}</div></div>
+      <div class="f-stat"><div class="label">Likelihood-adjusted</div><div class="value">${Math.round(wf/openValue*100)}%</div></div>
+    </div>
+    <div class="panel">
+      <h3>Weighted value by stage</h3>
+      <div class="hint">Each stage's value × its close probability. Move deals in Pipeline to see this shift.</div>
+      ${v.stages.map((s,i)=>{
+        const weighted = totals[i]*(v.probabilities[i]/100);
+        return `
+        <div class="fbar-row">
+          <div class="name">${s} <span class="mono" style="color:var(--text-faint)">· ${v.probabilities[i]}%</span></div>
+          <div class="fbar-track"><div class="fbar-fill" style="width:${(weighted/maxWeighted*100).toFixed(0)}%"></div></div>
+          <div class="figs">${fmt(Math.round(weighted), v.currency)}</div>
+        </div>`;
+      }).join("")}
+    </div>
+  `;
+}
+
+/* ============================= MIGRATION HELPERS ============================= */
+function formatPhoneLive(raw){
+  const digits = raw.replace(/\D/g,"");
+  if (digits.length === 10) return `(${digits.slice(0,3)}) ${digits.slice(3,6)}-${digits.slice(6)}`;
+  if (digits.length === 0) return "— type a phone number above";
+  return "— needs " + (10-digits.length > 0 ? (10-digits.length)+" more digit(s)" : "review, not a standard 10-digit number");
+}
+function formatNameLive(raw){
+  const cleaned = raw.trim().replace(/\s+/g," ");
+  if (!cleaned) return "— type a name above";
+  return cleaned.split(" ").map(w => w.length ? w[0].toUpperCase()+w.slice(1).toLowerCase() : w).join(" ");
+}
+
+const ISSUE_LABELS = {
+  "duplicate":"duplicate", "phone-format":"phone format", "missing-phone":"missing phone",
+  "missing-email":"missing email", "name-casing":"name casing"
+};
+
+let migrationScenario = "referral";
+
+/* ============================= RENDER: MIGRATION ============================= */
+function renderMigration(){
+  const scenario = MIGRATION[migrationScenario];
+  const messyCount = scenario.messy.length;
+  const cleanCount = scenario.clean.length;
+  const dupsMerged = scenario.clean.filter(c=>c.mergedFrom.length>1).length;
+  const flagged = scenario.clean.filter(c => (c.phone||"").includes("flagged") || (c.email||"").includes("flagged")).length;
+
+  document.getElementById("view-migration").innerHTML = `
+    <div class="panel">
+      <h3>Spreadsheet Rescue</h3>
+      <div class="hint">${scenario.note}</div>
+      <div class="scenario-switch">
+        <button class="scenario-btn ${migrationScenario==='referral'?'active':''}" data-sc="referral">Referral cleanup</button>
+        <button class="scenario-btn ${migrationScenario==='broker'?'active':''}" data-sc="broker">Broker database</button>
+      </div>
+    </div>
+
+    <div class="migration-stats">
+      <div class="m-stat"><div class="label">Messy rows in</div><div class="value">${messyCount}</div></div>
+      <div class="m-stat"><div class="label">Clean contacts out</div><div class="value">${cleanCount}</div></div>
+      <div class="m-stat"><div class="label">Duplicates merged</div><div class="value">${dupsMerged}</div></div>
+      <div class="m-stat"><div class="label">Flagged, not fabricated</div><div class="value">${flagged}</div></div>
+    </div>
+
+    <div class="migration-cols">
+      <div class="mtable-wrap">
+        <div class="mtable-head"><span>${scenario.sourceLabel}</span><span class="count">${messyCount} rows</span></div>
+        <div class="mtable-body">
+          ${scenario.messy.map(m=>`
+            <div class="mrow">
+              <div class="mname">${m.name}</div>
+              <div class="mmeta">${m.phone || "—"} · ${m.email || "—"} · ${m.company}</div>
+              <div class="issues">${m.issues.map(i=>`<span class="issue-tag">${ISSUE_LABELS[i]}</span>`).join("")}</div>
+            </div>
+          `).join("")}
+        </div>
+      </div>
+      <div class="mtable-wrap">
+        <div class="mtable-head"><span>Clean CRM records</span><span class="count">${cleanCount} contacts</span></div>
+        <div class="mtable-body">
+          ${scenario.clean.map(c=>`
+            <div class="mrow clean-row" data-clean="${c.id}">
+              <div class="mname">${c.name}</div>
+              <div class="mmeta">${c.phone} · ${c.email} · ${c.company}</div>
+              <div class="issues">${c.fixed.map(f=>`<span class="fixed-tag">${f}</span>`).join("")}</div>
+              <div class="toggle-hint">click to see source rows →</div>
+              <div class="merged-detail">Merged from: ${c.mergedFrom.map(id=>{
+                const src = scenario.messy.find(m=>m.id===id);
+                return src ? `<em>${src.name}</em> (${src.phone||'no phone'})` : id;
+              }).join(", ")}</div>
+            </div>
+          `).join("")}
+        </div>
+      </div>
+    </div>
+
+    <div class="panel playground">
+      <h3>Type-your-own-mess playground</h3>
+      <div class="hint">The same rules that cleaned the sheet above, running live on whatever you type.</div>
+      <div class="playground-grid">
+        <div class="pg-field">
+          <label>Raw phone number</label>
+          <input type="text" id="pgPhone" placeholder="e.g. 987.654.3210">
+          <div class="pg-out" id="pgPhoneOut">— type a phone number above</div>
+        </div>
+        <div class="pg-field">
+          <label>Raw name</label>
+          <input type="text" id="pgName" placeholder="e.g. dr JOHN mcallister">
+          <div class="pg-out" id="pgNameOut">— type a name above</div>
+        </div>
+      </div>
+    </div>
+  `;
+
+  document.querySelectorAll(".scenario-btn").forEach(btn=>{
+    btn.addEventListener("click", ()=>{
+      migrationScenario = btn.dataset.sc;
+      renderMigration();
+    });
+  });
+  document.querySelectorAll(".clean-row").forEach(row=>{
+    row.addEventListener("click", ()=> row.classList.toggle("open"));
+  });
+  const pgPhone = document.getElementById("pgPhone");
+  const pgName = document.getElementById("pgName");
+  pgPhone.addEventListener("input", e=>{
+    document.getElementById("pgPhoneOut").textContent = formatPhoneLive(e.target.value);
+  });
+  pgName.addEventListener("input", e=>{
+    document.getElementById("pgNameOut").textContent = formatNameLive(e.target.value);
+  });
+}
+
+/* ============================= RENDER: INTEGRATIONS ============================= */
+function renderIntegrations(){
+  const stack = ["HubSpot","GoHighLevel","Zoho CRM","Salesforce","Make.com","n8n","Zapier","Interakt / WhatsApp API","OpenAI API","Epic","Kareo","AdvancedMD","Athenahealth","Practice Fusion","Google Sheets"];
+  document.getElementById("view-integrations").innerHTML = `
+    <div class="panel">
+      <h3>Connected stack</h3>
+      <div class="hint">Every tool I've wired into a client CRM across current and past engagements.</div>
+      <div class="stack-strip">${stack.map(s=>`<span class="stack-pill">${s}</span>`).join("")}</div>
+    </div>
+    <div class="panel" style="margin-bottom:24px;">
+      <h3>Live data flows</h3>
+      <div class="hint">Each of these runs behind one of the four builds — this is the automation layer clients don't see, but always benefit from.</div>
+    </div>
+    ${INTEGRATIONS.map(i=>`
+      <div class="integration-card">
+        <div class="integration-head">
+          <div class="integration-flow">
+            <span class="node">${i.from}</span>
+            <span class="arrow">→</span>
+            <span class="node">${i.to}</span>
+          </div>
+          <div class="integration-status ${i.status}"><span class="dot"></span>${i.status === 'live' ? 'Live' : 'Paused'}</div>
+        </div>
+        <div class="integration-desc">${i.desc}</div>
+        <div class="integration-meta">
+          <span>Built with: ${i.tool}</span>
+          <span>${i.synced}</span>
+          <span>Last sync: ${i.lastSync}</span>
+        </div>
+      </div>
+    `).join("")}
+  `;
+}
+
+/* ============================= RENDER: NGO PROJECT ============================= */
+/* ============================= RENDER: FULL PORTAL PREVIEW ============================= */
+const PREVIEW_SCREENS = [
+  {id:"companies", label:"Companies"},
+  {id:"record", label:"Record Detail"},
+  {id:"tasks", label:"Tasks & Meetings"},
+  {id:"tickets", label:"Help Desk"},
+  {id:"campaigns", label:"Email Campaigns"},
+  {id:"forms", label:"Forms"},
+  {id:"reports", label:"Reports"},
+  {id:"tour", label:"Guided Tour"},
+];
+let previewScreen = "companies";
+
+function previewScreenHTML(screen){
+  const p = PORTAL_PREVIEW;
+  if (screen === "companies"){
+    return `
+      <div class="panel" style="padding:0;overflow:hidden;">
+        <table class="contacts">
+          <thead><tr><th>Company</th><th>Sector</th><th>Contacts</th><th>Open value</th></tr></thead>
+          <tbody>
+            ${p.companies.map(c=>`
+              <tr><td>${c.name}</td><td><span class="tag">${c.industry}</span></td><td>${c.contacts}</td><td class="mono">${c.openValue}</td></tr>
+            `).join("")}
+          </tbody>
+        </table>
+      </div>`;
+  }
+  if (screen === "record"){
+    const r = p.record;
+    const initials = r.name.split(" ").map(w=>w[0]).join("").slice(0,2).toUpperCase();
+    return `
+      <div class="record-card">
+        <div class="record-head">
+          <div class="record-avatar">${initials}</div>
+          <div><div class="r-name">${r.name}</div><div class="r-role">${r.role} · ${r.company}</div></div>
+        </div>
+        <div class="record-cols">
+          <div>
+            <div class="hint" style="margin-bottom:10px;">Properties</div>
+            <div class="property-list" style="grid-template-columns:1fr;">
+              ${r.properties.map(pr=>`
+                <div class="property-chip"><div class="p-name">${pr.label}</div><div class="p-desc">${pr.value}</div></div>
+              `).join("")}
+            </div>
+            <div class="hint" style="margin:16px 0 10px;">Associated deal</div>
+            <div class="deal-card" style="cursor:default;">
+              <div class="dname">${r.deal.name}</div>
+              <div class="dval">${r.deal.value}</div>
+              <div class="downer">${r.deal.stage}</div>
+            </div>
+          </div>
+          <div>
+            <div class="hint" style="margin-bottom:10px;">Activity timeline</div>
+            <ul class="timeline">
+              ${r.timeline.map(t=>`<li><span class="t-date">${t.date}</span><span>${t.event}</span></li>`).join("")}
+            </ul>
+          </div>
+        </div>
+      </div>`;
+  }
+  if (screen === "tasks"){
+    return `
+      <div class="record-cols">
+        <div>
+          <div class="hint" style="margin-bottom:10px;">Tasks — click to check off</div>
+          <div id="taskList">
+            ${p.tasks.map((t,i)=>`
+              <div class="task-item ${t.done?'done':''}" data-task="${i}">
+                <span class="t-check">${t.done?'✓':''}</span>
+                <span class="t-label">${t.label}</span>
+                <span class="t-due">${t.due}</span>
+              </div>
+            `).join("")}
+          </div>
+        </div>
+        <div>
+          <div class="hint" style="margin-bottom:10px;">Upcoming meetings</div>
+          ${p.meetings.map(m=>`
+            <div class="meeting-item"><span>${m.title}</span><span class="m-time">${m.time}</span></div>
+          `).join("")}
+        </div>
+      </div>`;
+  }
+  if (screen === "tickets"){
+    return `
+      <div class="record-cols">
+        <div class="panel" style="padding:0;margin-bottom:0;overflow:hidden;">
+          ${p.tickets.map(t=>`
+            <div class="ticket-row">
+              <span><span class="ticket-id">#${t.id}</span>${t.subject}</span>
+              <span class="ticket-status ${t.status}">${t.status}</span>
+            </div>
+          `).join("")}
+        </div>
+        <div>
+          <div class="hint" style="margin-bottom:10px;">Open thread — #103 ${p.ticketThread.subject}</div>
+          ${p.ticketThread.messages.map(m=>`
+            <div class="thread-msg"><div class="m-from">${m.from}</div>${m.text}</div>
+          `).join("")}
+        </div>
+      </div>`;
+  }
+  if (screen === "campaigns"){
+    return `
+      <div class="panel" style="padding:0;overflow:hidden;">
+        <table class="contacts">
+          <thead><tr><th>Campaign</th><th>Sent</th><th>Opened</th><th>Clicked</th><th>Replied</th></tr></thead>
+          <tbody>
+            ${p.campaigns.map(c=>`
+              <tr><td>${c.name}</td><td class="mono">${c.sent}</td><td class="mono">${c.opened}%</td><td class="mono">${c.clicked}%</td><td class="mono">${c.replied}</td></tr>
+            `).join("")}
+          </tbody>
+        </table>
+      </div>`;
+  }
+  if (screen === "forms"){
+    return `
+      <div class="panel" style="padding:0;overflow:hidden;">
+        <table class="contacts">
+          <thead><tr><th>Form</th><th>Page</th><th>Submissions</th><th>Conversion</th></tr></thead>
+          <tbody>
+            ${p.forms.map(f=>`
+              <tr><td>${f.name}</td><td class="mono" style="color:var(--text-faint);font-size:11.5px;">${f.page}</td><td class="mono">${f.submissions}</td><td class="mono">${f.rate}%</td></tr>
+            `).join("")}
+          </tbody>
+        </table>
+      </div>`;
+  }
+  if (screen === "reports"){
+    const maxBar = Math.max(...p.reportsBars.map(b=>b.value),1);
+    return `
+      <div class="report-grid">
+        <div class="report-card"><div class="rc-title">Deals closed — 6 month trend</div>${buildTrendSVG(p.reportsTrend)}</div>
+        <div class="report-card"><div class="rc-title">Referral pipeline by stage</div>
+          ${p.reportsBars.map(b=>`
+            <div class="stagebar-row" style="grid-template-columns:90px 1fr 24px;">
+              <div class="name">${b.label}</div>
+              <div class="stagebar-track"><div class="stagebar-fill" style="width:${(b.value/maxBar*100).toFixed(0)}%"></div></div>
+              <div class="val">${b.value}</div>
+            </div>`).join("")}
+        </div>
+        <div class="report-card"><div class="rc-title">Lead source split</div>
+          ${[["Referring physician",55],["Partner facility",25],["Self-referral / web",12],["Community outreach",8]].map((row,i)=>`
+            <div class="attr-row" style="grid-template-columns:120px 1fr 34px;">
+              <div class="a-name">${row[0]}</div>
+              <div class="attr-track"><div class="attr-fill" style="width:${row[1]}%;background:${CHART_COLORS[i%CHART_COLORS.length]}"></div></div>
+              <div class="a-pct">${row[1]}%</div>
+            </div>`).join("")}
+        </div>
+        <div class="report-card"><div class="rc-title">Automation runs this month</div>${buildTrendSVG([120,140,135,160,175,190])}</div>
+        <div class="report-card"><div class="rc-title">Avg. ticket resolution (hrs)</div>${buildTrendSVG([18,14,15,10,9,7])}</div>
+        <div class="report-card"><div class="rc-title">Email engagement rate</div>${buildTrendSVG([22,28,26,31,34,38])}</div>
+      </div>`;
+  }
+  if (screen === "tour"){
+    return `
+      <div class="tour-target"><i>Pipeline tab — this is where the callout below points</i></div>
+      <div class="tour-callout">
+        <div class="tc-step">Step 1 of 5</div>
+        <div class="tc-text">This is your live deal pipeline. Drag any card to move it to a new stage — the dashboard and forecast update automatically.</div>
+        <div class="tc-actions">
+          <div class="tour-dots"><span class="active"></span><span></span><span></span><span></span><span></span></div>
+          <button class="print-btn" style="padding:7px 14px;font-size:12px;">Next</button>
+        </div>
+      </div>`;
+  }
+  return "";
+}
+
+function renderPreview(){
+  document.getElementById("view-preview").innerHTML = `
+    <div class="panel">
+      <span class="preview-badge">Concept preview — not wired to live data</span>
+      <h3>What a complete build includes</h3>
+      <div class="hint" style="margin-bottom:0;">These 8 screens round out a full HubSpot-style portal. Pick one to see how it'd look.</div>
+      <div class="preview-switch">
+        ${PREVIEW_SCREENS.map(s=>`<button class="scenario-btn ${previewScreen===s.id?'active':''}" data-ps="${s.id}">${s.label}</button>`).join("")}
+      </div>
+    </div>
+    <div id="previewBody">${previewScreenHTML(previewScreen)}</div>
+  `;
+  document.querySelectorAll('[data-ps]').forEach(btn=>{
+    btn.addEventListener("click", ()=>{
+      previewScreen = btn.dataset.ps;
+      renderPreview();
+    });
+  });
+  document.querySelectorAll('[data-task]').forEach(item=>{
+    item.addEventListener("click", ()=>{
+      const i = parseInt(item.dataset.task,10);
+      PORTAL_PREVIEW.tasks[i].done = !PORTAL_PREVIEW.tasks[i].done;
+      renderPreview();
+    });
+  });
+}
+
+function renderNgo(){
+  const p = NGO_PROJECT;
+  document.getElementById("view-ngo").innerHTML = `
+    <div class="panel">
+      <span class="ngo-badge">Real delivered project</span>
+      <h3>${p.name}</h3>
+      <div class="hint" style="margin-bottom:4px;">${p.tagline}</div>
+      <p style="font-size:13.5px;color:var(--text-dim);line-height:1.7;max-width:820px;">${p.overview}</p>
+      <div class="stack-strip" style="margin-top:14px;">${p.stack.map(s=>`<span class="stack-pill">${s}</span>`).join("")}</div>
+    </div>
+
+    <div class="panel">
+      <h3>The 10 operational modules</h3>
+      <div class="hint">Nine linked Google Sheets, structured as ten functional modules.</div>
+      <div class="module-grid">
+        ${p.modules.map(m=>`
+          <div class="module-card">
+            <div class="m-name">${m.name}</div>
+            <div class="m-desc">${m.desc}</div>
+          </div>
+        `).join("")}
+      </div>
+    </div>
+
+    <div class="panel">
+      <h3>How a message actually moves through the system</h3>
+      <div class="chain">
+        ${p.flow.map((step,i)=> (i===0? `<span class="chip trigger">⚡ ${step}</span>` : `<span class="arrow">→</span><span class="chip">${step}</span>`)).join("")}
+      </div>
+    </div>
+
+    <div class="panel">
+      <h3>What was delivered</h3>
+      <ul class="deliv-list">
+        ${p.deliverables.map(d=>`<li>${d}</li>`).join("")}
+      </ul>
+    </div>
+  `;
+}
+
+/* ============================= ROUTER ============================= */
+const RENDERERS = {
+  dashboard: renderDashboard,
+  setup: renderSetup,
+  pipeline: renderPipeline,
+  contacts: renderContacts,
+  workflows: renderWorkflows,
+  quote: renderQuote,
+  forecast: renderForecast,
+};
+
+const TOOL_RENDERERS = {
+  migration: renderMigration,
+  integrations: renderIntegrations,
+  preview: renderPreview,
+  ngo: renderNgo,
+};
+
+function navigate(vertical, section){
+  if (TOOL_TABS.includes(vertical)){
+    location.hash = `#/${vertical}`;
+    return;
+  }
+  if (!VERTICALS[vertical]) vertical = VERTICAL_ORDER[0];
+  if (!RENDERERS[section]) section = "dashboard";
+  location.hash = `#/${vertical}/${section}`;
+}
+
+function renderCurrent(){
+  document.querySelectorAll(".view").forEach(v=>v.classList.remove("active"));
+  if (TOOL_TABS.includes(state.vertical)){
+    document.getElementById("view-" + state.vertical).classList.add("active");
+    renderVerticalTabs();
+    renderSectionTabs();
+    TOOL_RENDERERS[state.vertical]();
+    return;
+  }
+  document.getElementById("view-" + state.section).classList.add("active");
+  renderVerticalTabs();
+  renderSectionTabs();
+  RENDERERS[state.section]();
+}
+
+function parseHash(){
+  const parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
+  if (TOOL_TABS.includes(parts[0])){
+    state = { vertical: parts[0], section: null };
+    renderCurrent();
+    return;
+  }
+  const vertical = VERTICALS[parts[0]] ? parts[0] : VERTICAL_ORDER[0];
+  const section = RENDERERS[parts[1]] ? parts[1] : "dashboard";
+  state = { vertical, section };
+  renderCurrent();
+}
+
+window.addEventListener("hashchange", parseHash);
+window.addEventListener("DOMContentLoaded", ()=>{
+  renderTicker();
+  if (!location.hash) location.hash = "#/healthcare/dashboard";
+  parseHash();
+});
+</script>
+</body>
+</html>
